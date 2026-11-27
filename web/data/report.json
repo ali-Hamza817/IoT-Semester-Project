@@ -1,0 +1,4138 @@
+{
+ "facts": {
+  "n_full": 1379274,
+  "n_sub": 49997,
+  "pct_sub": 3.62,
+  "pct_removed": 96.4,
+  "n_attributes": 14,
+  "n_features": 12,
+  "n_targets": 2,
+  "n_attack_types": 9,
+  "n_checks": 266,
+  "n_ok": 261,
+  "n_mismatch": 5,
+  "n_unexplained": 0,
+  "pct_ok": 98.1,
+  "identical_subset": true,
+  "target_size": 50000,
+  "random_state": 42,
+  "percent_decimals": 4,
+  "concat_order": [
+   "Benign",
+   "backdoor",
+   "dos",
+   "ddos",
+   "injection",
+   "mitm",
+   "password",
+   "ransomware",
+   "scanning",
+   "xss"
+  ],
+  "sha1": "ee8ee11c7e08bee0fb3d8d196d5c5fd2520a44d2",
+  "run_generated": "2026-11-27 19:26",
+  "run_seconds": 28,
+  "max_dev_paper": "0.00207",
+  "max_dev_ours": "0.00207",
+  "n_classes": 10,
+  "max_not_preserved": 4,
+  "n_numeric": 5,
+  "ransomware_sub": 5,
+  "ransomware_full": 142,
+  "mitm_sub": 46,
+  "mitm_full": 1295,
+  "zero_ip_both": 309,
+  "zero_ip_both_sub": 9,
+  "corr_ib_ob": {
+   "paper": "0.5",
+   "ours": "0.5",
+   "match": true,
+   "sub": {
+    "paper": "0.01",
+    "ours": "0.01",
+    "match": true
+   }
+  },
+  "corr_ob_ip": {
+   "paper": "0.4",
+   "ours": "0.4",
+   "match": true,
+   "sub": {
+    "paper": "0.01",
+    "ours": "0.01",
+    "match": true
+   }
+  },
+  "corr_ib_op": {
+   "paper": "0.32",
+   "ours": "0.32",
+   "match": true,
+   "sub": {
+    "paper": "0.02",
+    "ours": "0.02",
+    "match": true
+   }
+  },
+  "corr_ib_ip": {
+   "paper": "0.86",
+   "ours": "0.86",
+   "match": true,
+   "sub": {
+    "paper": "0.98",
+    "ours": "0.98",
+    "match": true
+   }
+  },
+  "corr_ob_op": {
+   "paper": "0.73",
+   "ours": "0.73",
+   "match": true,
+   "sub": {
+    "paper": "0.75",
+    "ours": "0.75",
+    "match": true
+   }
+  },
+  "sens_k0": {
+   "k": 0.0,
+   "flows_removed": 0.0,
+   "r(IN_BYTES,OUT_BYTES)": 0.503,
+   "r(OUT_BYTES,IN_PKTS)": 0.401,
+   "r(IN_BYTES,OUT_PKTS)": 0.319
+  },
+  "sens_k5": {
+   "k": 5.0,
+   "flows_removed": 8.0,
+   "r(IN_BYTES,OUT_BYTES)": 0.179,
+   "r(OUT_BYTES,IN_PKTS)": 0.163,
+   "r(IN_BYTES,OUT_PKTS)": 0.127
+  },
+  "sens_k100": {
+   "k": 100.0,
+   "flows_removed": 178.0,
+   "r(IN_BYTES,OUT_BYTES)": 0.109,
+   "r(OUT_BYTES,IN_PKTS)": 0.082,
+   "r(IN_BYTES,OUT_PKTS)": 0.177
+  },
+  "outpkts_max": {
+   "full": 1349068,
+   "sub": 99744
+  },
+  "missing_total": {
+   "paper": "0",
+   "ours": "0",
+   "match": true
+  },
+  "records_check": {
+   "paper": "1379274",
+   "ours": "1379274",
+   "match": true
+  },
+  "sub_check": {
+   "paper": "49997",
+   "ours": "49997",
+   "match": true
+  },
+  "exact_alloc_total": 49995
+ },
+ "run": {
+  "generated": "2026-11-27 19:26",
+  "runtime_s": 28,
+  "csv": "data/raw/extracted/7ca78ae35fa4961a_MOHANAD_A4706/data/NF-ToN-IoT.csv",
+  "sha1": "ee8ee11c7e08bee0fb3d8d196d5c5fd2520a44d2",
+  "reference_check": {
+   "our_shape": [
+    49997,
+    14
+   ],
+   "reference_shape": [
+    49997,
+    14
+   ],
+   "same_columns": true,
+   "identical_rows_and_order": true
+  },
+  "overview": {
+   "n_records": 1379274,
+   "n_attributes": 14,
+   "n_features": 12,
+   "n_targets": 2,
+   "label_values": [
+    0,
+    1
+   ],
+   "attack_values": [
+    "backdoor",
+    "Benign",
+    "ddos",
+    "dos",
+    "injection",
+    "mitm",
+    "password",
+    "ransomware",
+    "scanning",
+    "xss"
+   ],
+   "n_attack_types": 9
+  },
+  "unspecified_ip": "{'IPV4_SRC_ADDR': 309, 'IPV4_DST_ADDR': 309}"
+ },
+ "environment": {
+  "python": "3.13.0",
+  "pandas": "3.0.3",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "matplotlib": "3.10.9"
+ },
+ "checks": [
+  {
+   "Section": "Step 1",
+   "Item": "records (full)",
+   "Paper": "1379274",
+   "Reproduced": "1379274",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Step 1",
+   "Item": "attributes",
+   "Paper": "14",
+   "Reproduced": "14",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Step 2",
+   "Item": "missing cells (any kind)",
+   "Paper": "0",
+   "Reproduced": "0",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "IPV4_SRC_ADDR unique",
+   "Paper": "174",
+   "Reproduced": "174",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "IPV4_SRC_ADDR zero count",
+   "Paper": "0",
+   "Reproduced": "0",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "IPV4_SRC_ADDR zero %",
+   "Paper": "0.0",
+   "Reproduced": "0.0",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "IPV4_DST_ADDR unique",
+   "Paper": "1478",
+   "Reproduced": "1478",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "IPV4_DST_ADDR zero count",
+   "Paper": "0",
+   "Reproduced": "0",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "IPV4_DST_ADDR zero %",
+   "Paper": "0.0",
+   "Reproduced": "0.0",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "L4_SRC_PORT unique",
+   "Paper": "38857",
+   "Reproduced": "38857",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "L4_SRC_PORT zero count",
+   "Paper": "6323",
+   "Reproduced": "6323",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "L4_SRC_PORT zero %",
+   "Paper": "0.46",
+   "Reproduced": "0.46",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "L4_DST_PORT unique",
+   "Paper": "16071",
+   "Reproduced": "16071",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "L4_DST_PORT zero count",
+   "Paper": "6323",
+   "Reproduced": "6323",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "L4_DST_PORT zero %",
+   "Paper": "0.46",
+   "Reproduced": "0.46",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "PROTOCOL unique",
+   "Paper": "5",
+   "Reproduced": "5",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "PROTOCOL zero count",
+   "Paper": "0",
+   "Reproduced": "0",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "PROTOCOL zero %",
+   "Paper": "0.0",
+   "Reproduced": "0.0",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "L7_PROTO unique",
+   "Paper": "97",
+   "Reproduced": "97",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "L7_PROTO zero count",
+   "Paper": "14342",
+   "Reproduced": "14342",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "L7_PROTO zero %",
+   "Paper": "1.04",
+   "Reproduced": "1.04",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "IN_BYTES unique",
+   "Paper": "5049",
+   "Reproduced": "5049",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "IN_BYTES zero count",
+   "Paper": "0",
+   "Reproduced": "0",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "IN_BYTES zero %",
+   "Paper": "0.0",
+   "Reproduced": "0.0",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "OUT_BYTES unique",
+   "Paper": "5140",
+   "Reproduced": "5140",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "OUT_BYTES zero count",
+   "Paper": "147823",
+   "Reproduced": "147823",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "OUT_BYTES zero %",
+   "Paper": "10.72",
+   "Reproduced": "10.72",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "IN_PKTS unique",
+   "Paper": "921",
+   "Reproduced": "921",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "IN_PKTS zero count",
+   "Paper": "0",
+   "Reproduced": "0",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "IN_PKTS zero %",
+   "Paper": "0.0",
+   "Reproduced": "0.0",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "OUT_PKTS unique",
+   "Paper": "812",
+   "Reproduced": "812",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "OUT_PKTS zero count",
+   "Paper": "147823",
+   "Reproduced": "147823",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "OUT_PKTS zero %",
+   "Paper": "10.72",
+   "Reproduced": "10.72",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "TCP_FLAGS unique",
+   "Paper": "24",
+   "Reproduced": "24",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "TCP_FLAGS zero count",
+   "Paper": "127790",
+   "Reproduced": "127790",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "TCP_FLAGS zero %",
+   "Paper": "9.27",
+   "Reproduced": "9.27",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "FLOW_DURATION_MILLISECONDS unique",
+   "Paper": "28408",
+   "Reproduced": "28408",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "FLOW_DURATION_MILLISECONDS zero count",
+   "Paper": "372255",
+   "Reproduced": "372255",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 2",
+   "Item": "FLOW_DURATION_MILLISECONDS zero %",
+   "Paper": "26.99",
+   "Reproduced": "26.99",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 3",
+   "Item": "IPV4_SRC_ADDR mode",
+   "Paper": "192.168.1.31",
+   "Reproduced": "192.168.1.31",
+   "Abs diff": "",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": null
+  },
+  {
+   "Section": "Table 3",
+   "Item": "IPV4_SRC_ADDR entropy",
+   "Paper": "3.215",
+   "Reproduced": "3.215",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 3.0
+  },
+  {
+   "Section": "Table 3",
+   "Item": "IPV4_SRC_ADDR max entropy",
+   "Paper": "7.443",
+   "Reproduced": "7.443",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 3.0
+  },
+  {
+   "Section": "Table 3",
+   "Item": "IPV4_DST_ADDR mode",
+   "Paper": "192.168.1.190",
+   "Reproduced": "192.168.1.190",
+   "Abs diff": "",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": null
+  },
+  {
+   "Section": "Table 3",
+   "Item": "IPV4_DST_ADDR entropy",
+   "Paper": "3.598",
+   "Reproduced": "3.598",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 3.0
+  },
+  {
+   "Section": "Table 3",
+   "Item": "IPV4_DST_ADDR max entropy",
+   "Paper": "10.529",
+   "Reproduced": "10.529",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 3.0
+  },
+  {
+   "Section": "Table 3",
+   "Item": "PROTOCOL mode",
+   "Paper": "6",
+   "Reproduced": "6",
+   "Abs diff": "",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": null
+  },
+  {
+   "Section": "Table 3",
+   "Item": "PROTOCOL entropy",
+   "Paper": "0.474",
+   "Reproduced": "0.474",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 3.0
+  },
+  {
+   "Section": "Table 3",
+   "Item": "PROTOCOL max entropy",
+   "Paper": "2.322",
+   "Reproduced": "2.322",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 3.0
+  },
+  {
+   "Section": "Table 3",
+   "Item": "L4_SRC_PORT mode",
+   "Paper": "443",
+   "Reproduced": "443",
+   "Abs diff": "",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": null
+  },
+  {
+   "Section": "Table 3",
+   "Item": "L4_SRC_PORT entropy",
+   "Paper": "13.095",
+   "Reproduced": "13.095",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 3.0
+  },
+  {
+   "Section": "Table 3",
+   "Item": "L4_SRC_PORT max entropy",
+   "Paper": "15.246",
+   "Reproduced": "15.246",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 3.0
+  },
+  {
+   "Section": "Table 3",
+   "Item": "L4_DST_PORT mode",
+   "Paper": "80",
+   "Reproduced": "80",
+   "Abs diff": "",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": null
+  },
+  {
+   "Section": "Table 3",
+   "Item": "L4_DST_PORT entropy",
+   "Paper": "3.681",
+   "Reproduced": "3.681",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 3.0
+  },
+  {
+   "Section": "Table 3",
+   "Item": "L4_DST_PORT max entropy",
+   "Paper": "13.972",
+   "Reproduced": "13.972",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 3.0
+  },
+  {
+   "Section": "Table 3",
+   "Item": "TCP_FLAGS mode",
+   "Paper": "27",
+   "Reproduced": "27",
+   "Abs diff": "",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": null
+  },
+  {
+   "Section": "Table 3",
+   "Item": "TCP_FLAGS entropy",
+   "Paper": "2.568",
+   "Reproduced": "2.568",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 3.0
+  },
+  {
+   "Section": "Table 3",
+   "Item": "TCP_FLAGS max entropy",
+   "Paper": "4.585",
+   "Reproduced": "4.585",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 3.0
+  },
+  {
+   "Section": "Table 3",
+   "Item": "L7_PROTO mode",
+   "Paper": "7.0",
+   "Reproduced": "7.0",
+   "Abs diff": "",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": null
+  },
+  {
+   "Section": "Table 3",
+   "Item": "L7_PROTO entropy",
+   "Paper": "1.825",
+   "Reproduced": "1.825",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 3.0
+  },
+  {
+   "Section": "Table 3",
+   "Item": "L7_PROTO max entropy",
+   "Paper": "6.6",
+   "Reproduced": "6.6",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 3.0
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "IPV4_SRC_ADDR rank 1 value",
+   "Paper": "192.168.1.31",
+   "Reproduced": "192.168.1.31",
+   "Abs diff": "",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": null
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "IPV4_SRC_ADDR rank 1 %",
+   "Paper": "19.57",
+   "Reproduced": "19.57",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "IPV4_SRC_ADDR rank 2 value",
+   "Paper": "192.168.1.30",
+   "Reproduced": "192.168.1.30",
+   "Abs diff": "",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": null
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "IPV4_SRC_ADDR rank 2 %",
+   "Paper": "19.5",
+   "Reproduced": "19.5",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "IPV4_SRC_ADDR rank 3 value",
+   "Paper": "192.168.1.36",
+   "Reproduced": "192.168.1.36",
+   "Abs diff": "",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": null
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "IPV4_SRC_ADDR rank 3 %",
+   "Paper": "17.72",
+   "Reproduced": "17.72",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "IPV4_SRC_ADDR rank 4 value",
+   "Paper": "192.168.1.33",
+   "Reproduced": "192.168.1.33",
+   "Abs diff": "",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": null
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "IPV4_SRC_ADDR rank 4 %",
+   "Paper": "14.19",
+   "Reproduced": "14.19",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "IPV4_DST_ADDR rank 1 value",
+   "Paper": "192.168.1.190",
+   "Reproduced": "192.168.1.190",
+   "Abs diff": "",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": null
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "IPV4_DST_ADDR rank 1 %",
+   "Paper": "20.85",
+   "Reproduced": "20.85",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "IPV4_DST_ADDR rank 2 value",
+   "Paper": "192.168.1.184",
+   "Reproduced": "192.168.1.184",
+   "Abs diff": "",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": null
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "IPV4_DST_ADDR rank 2 %",
+   "Paper": "17.47",
+   "Reproduced": "17.47",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "IPV4_DST_ADDR rank 3 value",
+   "Paper": "192.168.1.195",
+   "Reproduced": "192.168.1.195",
+   "Abs diff": "",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": null
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "IPV4_DST_ADDR rank 3 %",
+   "Paper": "13.9",
+   "Reproduced": "13.9",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "IPV4_DST_ADDR rank 4 value",
+   "Paper": "192.168.1.152",
+   "Reproduced": "192.168.1.152",
+   "Abs diff": "",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": null
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "IPV4_DST_ADDR rank 4 %",
+   "Paper": "13.79",
+   "Reproduced": "13.79",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "PROTOCOL rank 1 value",
+   "Paper": "6",
+   "Reproduced": "6",
+   "Abs diff": "",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": null
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "PROTOCOL rank 1 %",
+   "Paper": "90.73",
+   "Reproduced": "90.73",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "PROTOCOL rank 2 value",
+   "Paper": "17",
+   "Reproduced": "17",
+   "Abs diff": "",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": null
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "PROTOCOL rank 2 %",
+   "Paper": "8.81",
+   "Reproduced": "8.81",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "L4_SRC_PORT rank 1 value",
+   "Paper": "443",
+   "Reproduced": "443",
+   "Abs diff": "",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": null
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "L4_SRC_PORT rank 1 %",
+   "Paper": "8.2",
+   "Reproduced": "8.2",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "L4_SRC_PORT rank 2 value",
+   "Paper": "80",
+   "Reproduced": "80",
+   "Abs diff": "",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": null
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "L4_SRC_PORT rank 2 %",
+   "Paper": "2.65",
+   "Reproduced": "2.65",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "L4_SRC_PORT rank 3 value",
+   "Paper": "8080",
+   "Reproduced": "8080",
+   "Abs diff": "",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": null
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "L4_SRC_PORT rank 3 %",
+   "Paper": "1.22",
+   "Reproduced": "1.22",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "L4_DST_PORT rank 1 value",
+   "Paper": "80",
+   "Reproduced": "80",
+   "Abs diff": "",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": null
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "L4_DST_PORT rank 1 %",
+   "Paper": "58.56",
+   "Reproduced": "58.56",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "L4_DST_PORT rank 2 value",
+   "Paper": "443",
+   "Reproduced": "443",
+   "Abs diff": "",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": null
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "L4_DST_PORT rank 2 %",
+   "Paper": "16.91",
+   "Reproduced": "16.91",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "L4_DST_PORT rank 3 value",
+   "Paper": "53",
+   "Reproduced": "53",
+   "Abs diff": "",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": null
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "L4_DST_PORT rank 3 %",
+   "Paper": "6.14",
+   "Reproduced": "6.14",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "TCP_FLAGS rank 1 value",
+   "Paper": "27",
+   "Reproduced": "27",
+   "Abs diff": "",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": null
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "TCP_FLAGS rank 1 %",
+   "Paper": "44.63",
+   "Reproduced": "44.63",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "TCP_FLAGS rank 2 value",
+   "Paper": "18",
+   "Reproduced": "18",
+   "Abs diff": "",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": null
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "TCP_FLAGS rank 2 %",
+   "Paper": "19.8",
+   "Reproduced": "19.8",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "L7_PROTO rank 1 value",
+   "Paper": "7.0",
+   "Reproduced": "7.0",
+   "Abs diff": "",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": null
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "L7_PROTO rank 1 %",
+   "Paper": "59.31",
+   "Reproduced": "59.32",
+   "Abs diff": "0.00999999999999801",
+   "Match": false,
+   "Explanation": "Exact value is 59.3151%: the paper truncates (59.31) where standard rounding gives 59.32.",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "L7_PROTO rank 2 value",
+   "Paper": "91.0",
+   "Reproduced": "91.0",
+   "Abs diff": "",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": null
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "Item": "L7_PROTO rank 2 %",
+   "Paper": "25.01",
+   "Reproduced": "25.01",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "Benign full count",
+   "Paper": "270279",
+   "Reproduced": "270279",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "Benign full %",
+   "Paper": "19.595744",
+   "Reproduced": "19.595744",
+   "Abs diff": "1.5214960669140964e-07",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "Benign sub count",
+   "Paper": "9797",
+   "Reproduced": "9797",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "Benign sub %",
+   "Paper": "19.595176",
+   "Reproduced": "19.595176",
+   "Abs diff": "2.894573647438392e-07",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "backdoor full count",
+   "Paper": "17247",
+   "Reproduced": "17247",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "backdoor full %",
+   "Paper": "1.25044",
+   "Reproduced": "1.25044",
+   "Abs diff": "4.491058340772014e-07",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "backdoor sub count",
+   "Paper": "625",
+   "Reproduced": "625",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "backdoor sub %",
+   "Paper": "1.250075",
+   "Reproduced": "1.250075",
+   "Abs diff": "4.500270156526653e-09",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "ddos full count",
+   "Paper": "326345",
+   "Reproduced": "326345",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "ddos full %",
+   "Paper": "23.660636",
+   "Reproduced": "23.660636",
+   "Abs diff": "4.224251526352418e-08",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "ddos sub count",
+   "Paper": "11830",
+   "Reproduced": "11830",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "ddos sub %",
+   "Paper": "23.66142",
+   "Reproduced": "23.66142",
+   "Abs diff": "3.1481888740358954e-07",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "dos full count",
+   "Paper": "17717",
+   "Reproduced": "17717",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "dos full %",
+   "Paper": "1.284516",
+   "Reproduced": "1.284516",
+   "Abs diff": "3.470057434729057e-07",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "dos sub count",
+   "Paper": "642",
+   "Reproduced": "642",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "dos sub %",
+   "Paper": "1.284077",
+   "Reproduced": "1.284077",
+   "Abs diff": "4.462267755300786e-08",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "injection full count",
+   "Paper": "468539",
+   "Reproduced": "468539",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "injection full %",
+   "Paper": "33.969973",
+   "Reproduced": "33.969973",
+   "Abs diff": "3.912217607648927e-07",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "injection sub count",
+   "Paper": "16985",
+   "Reproduced": "16985",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "injection sub %",
+   "Paper": "33.972038",
+   "Reproduced": "33.972038",
+   "Abs diff": "3.2229933566441105e-07",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "mitm full count",
+   "Paper": "1295",
+   "Reproduced": "1295",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "mitm full %",
+   "Paper": "0.09389",
+   "Reproduced": "0.09389",
+   "Abs diff": "2.5999185082614673e-08",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "mitm sub count",
+   "Paper": "46",
+   "Reproduced": "46",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "mitm sub %",
+   "Paper": "0.092006",
+   "Reproduced": "0.092006",
+   "Abs diff": "4.796687801400523e-07",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "password full count",
+   "Paper": "156299",
+   "Reproduced": "156299",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "password full %",
+   "Paper": "11.331976",
+   "Reproduced": "11.331976",
+   "Abs diff": "9.75701706096288e-08",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "password sub count",
+   "Paper": "5666",
+   "Reproduced": "5666",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "password sub %",
+   "Paper": "11.33268",
+   "Reproduced": "11.33268",
+   "Abs diff": "3.920235158716423e-08",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "ransomware full count",
+   "Paper": "142",
+   "Reproduced": "142",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "ransomware full %",
+   "Paper": "0.010295",
+   "Reproduced": "0.010295",
+   "Abs diff": "2.712803982372197e-07",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "ransomware sub count",
+   "Paper": "5",
+   "Reproduced": "5",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "ransomware sub %",
+   "Paper": "0.010001",
+   "Reproduced": "0.010001",
+   "Abs diff": "3.999639978397723e-07",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "scanning full count",
+   "Paper": "21467",
+   "Reproduced": "21467",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "scanning full %",
+   "Paper": "1.556399",
+   "Reproduced": "1.556399",
+   "Abs diff": "4.888992326534947e-07",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "scanning sub count",
+   "Paper": "778",
+   "Reproduced": "778",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "scanning sub %",
+   "Paper": "1.556093",
+   "Reproduced": "1.556093",
+   "Abs diff": "3.656019360587237e-07",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "xss full count",
+   "Paper": "99944",
+   "Reproduced": "99944",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "xss full %",
+   "Paper": "7.246131",
+   "Reproduced": "7.246131",
+   "Abs diff": "6.444984812503662e-08",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "xss sub count",
+   "Paper": "3623",
+   "Reproduced": "3623",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "xss sub %",
+   "Paper": "7.246435",
+   "Reproduced": "7.246435",
+   "Abs diff": "2.1391283500094005e-07",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "Total (Label=1) full count",
+   "Paper": "1108995",
+   "Reproduced": "1108995",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "Total (Label=1) full %",
+   "Paper": "80.404256",
+   "Reproduced": "80.404256",
+   "Abs diff": "1.521495960332686e-07",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "Total (Label=1) sub count",
+   "Paper": "40200",
+   "Reproduced": "40200",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "Total (Label=1) sub %",
+   "Paper": "80.404824",
+   "Reproduced": "80.404824",
+   "Abs diff": "2.8945736119112553e-07",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 4",
+   "Item": "Total records (sub)",
+   "Paper": "49997",
+   "Reproduced": "49997",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Sec 4",
+   "Item": "max |class % deviation| (pp)",
+   "Paper": "0.00207",
+   "Reproduced": "0.00207",
+   "Abs diff": "4.286478908916043e-06",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 5.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "IN_BYTES Min (full)",
+   "Paper": "0",
+   "Reproduced": "28",
+   "Abs diff": "28.0",
+   "Match": false,
+   "Explanation": "Paper's Table 5 contradicts its own Table 2: IN_BYTES has 0 zero-valued cells, so its minimum cannot be 0. Observed min = 28.",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "IN_BYTES Min (sub)",
+   "Paper": "0",
+   "Reproduced": "28",
+   "Abs diff": "28.0",
+   "Match": false,
+   "Explanation": "Same inconsistency as the full dataset (sub-sample min = 28).",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "IN_BYTES Max (full)",
+   "Paper": "79415904",
+   "Reproduced": "79415904",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "IN_BYTES Max (sub)",
+   "Paper": "20640060",
+   "Reproduced": "20640060",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "IN_BYTES Mean (full)",
+   "Paper": "1466.23",
+   "Reproduced": "1466.23",
+   "Abs diff": "0.0008642372727081238",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "IN_BYTES Mean (sub)",
+   "Paper": "1262.97",
+   "Reproduced": "1262.97",
+   "Abs diff": "0.0002818169091369782",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "IN_BYTES Q1 (full)",
+   "Paper": "112",
+   "Reproduced": "112",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "IN_BYTES Q1 (sub)",
+   "Paper": "112",
+   "Reproduced": "112",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "IN_BYTES Q2 (full)",
+   "Paper": "458",
+   "Reproduced": "458",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "IN_BYTES Q2 (sub)",
+   "Paper": "458",
+   "Reproduced": "458",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "IN_BYTES Q3 (full)",
+   "Paper": "554",
+   "Reproduced": "554",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "IN_BYTES Q3 (sub)",
+   "Paper": "555",
+   "Reproduced": "555",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "IN_BYTES Std (full)",
+   "Paper": "177963.17",
+   "Reproduced": "177963.17",
+   "Abs diff": "0.0008398327045142651",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "IN_BYTES Std (sub)",
+   "Paper": "97316.39",
+   "Reproduced": "97316.39",
+   "Abs diff": "0.002327603899175301",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "IN_BYTES Skewness (full)",
+   "Paper": "315.76",
+   "Reproduced": "315.76",
+   "Abs diff": "0.0046003712337210345",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "IN_BYTES Skewness (sub)",
+   "Paper": "196.76",
+   "Reproduced": "196.76",
+   "Abs diff": "0.0030547561298988057",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "IN_BYTES Kurtosis (full)",
+   "Paper": "110425.1",
+   "Reproduced": "110425.1",
+   "Abs diff": "0.002020059822825715",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "IN_BYTES Kurtosis (sub)",
+   "Paper": "40853.35",
+   "Reproduced": "40853.35",
+   "Abs diff": "0.002502159753930755",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "IN_BYTES Outlier Ratio (full)",
+   "Paper": "0.034103",
+   "Reproduced": "0.034103",
+   "Abs diff": "2.7639323296052565e-07",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "IN_BYTES Outlier Ratio (sub)",
+   "Paper": "0.033022",
+   "Reproduced": "0.033022",
+   "Abs diff": "1.8681120872443557e-08",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "OUT_BYTES Min (full)",
+   "Paper": "0",
+   "Reproduced": "0",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "OUT_BYTES Min (sub)",
+   "Paper": "0",
+   "Reproduced": "0",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "OUT_BYTES Max (full)",
+   "Paper": "70165175",
+   "Reproduced": "70165175",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "OUT_BYTES Max (sub)",
+   "Paper": "10796832",
+   "Reproduced": "10796832",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "OUT_BYTES Mean (full)",
+   "Paper": "2745.43",
+   "Reproduced": "2745.43",
+   "Abs diff": "0.004165365257449594",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "OUT_BYTES Mean (sub)",
+   "Paper": "2691.21",
+   "Reproduced": "2691.21",
+   "Abs diff": "0.0006726403585162188",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "OUT_BYTES Q1 (full)",
+   "Paper": "60",
+   "Reproduced": "60",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "OUT_BYTES Q1 (sub)",
+   "Paper": "60",
+   "Reproduced": "60",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "OUT_BYTES Q2 (full)",
+   "Paper": "696",
+   "Reproduced": "696",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "OUT_BYTES Q2 (sub)",
+   "Paper": "696",
+   "Reproduced": "696",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "OUT_BYTES Q3 (full)",
+   "Paper": "2239",
+   "Reproduced": "2239",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "OUT_BYTES Q3 (sub)",
+   "Paper": "2239",
+   "Reproduced": "2239",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "OUT_BYTES Std (full)",
+   "Paper": "110558.95",
+   "Reproduced": "110558.95",
+   "Abs diff": "0.001497745543019846",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "OUT_BYTES Std (sub)",
+   "Paper": "54035.36",
+   "Reproduced": "54035.36",
+   "Abs diff": "0.004935971890517976",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "OUT_BYTES Skewness (full)",
+   "Paper": "431.08",
+   "Reproduced": "431.08",
+   "Abs diff": "0.0036966453117202036",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "OUT_BYTES Skewness (sub)",
+   "Paper": "169.77",
+   "Reproduced": "169.77",
+   "Abs diff": "0.00425347655490782",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "OUT_BYTES Kurtosis (full)",
+   "Paper": "227684.79",
+   "Reproduced": "227684.79",
+   "Abs diff": "0.0008777152979746461",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "OUT_BYTES Kurtosis (sub)",
+   "Paper": "32492.39",
+   "Reproduced": "32492.39",
+   "Abs diff": "0.00044882905058329925",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "OUT_BYTES Outlier Ratio (full)",
+   "Paper": "0.087107",
+   "Reproduced": "0.087107",
+   "Abs diff": "4.20280524382477e-07",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "OUT_BYTES Outlier Ratio (sub)",
+   "Paper": "0.088165",
+   "Reproduced": "0.088165",
+   "Abs diff": "2.89917395049355e-07",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "IN_PKTS Min (full)",
+   "Paper": "1",
+   "Reproduced": "1",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "IN_PKTS Min (sub)",
+   "Paper": "1",
+   "Reproduced": "1",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "IN_PKTS Max (full)",
+   "Paper": "1221043",
+   "Reproduced": "1221043",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "IN_PKTS Max (sub)",
+   "Paper": "737145",
+   "Reproduced": "737145",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "IN_PKTS Mean (full)",
+   "Paper": "18.01",
+   "Reproduced": "18.01",
+   "Abs diff": "0.0017094065428651106",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "IN_PKTS Mean (sub)",
+   "Paper": "22.41",
+   "Reproduced": "22.41",
+   "Abs diff": "0.004984899093944506",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "IN_PKTS Q1 (full)",
+   "Paper": "2",
+   "Reproduced": "2",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "IN_PKTS Q1 (sub)",
+   "Paper": "2",
+   "Reproduced": "2",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "IN_PKTS Q2 (full)",
+   "Paper": "4",
+   "Reproduced": "4",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "IN_PKTS Q2 (sub)",
+   "Paper": "4",
+   "Reproduced": "4",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "IN_PKTS Q3 (full)",
+   "Paper": "5",
+   "Reproduced": "5",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "IN_PKTS Q3 (sub)",
+   "Paper": "5",
+   "Reproduced": "5",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "IN_PKTS Std (full)",
+   "Paper": "2885.74",
+   "Reproduced": "2885.74",
+   "Abs diff": "0.0008261040297838917",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "IN_PKTS Std (sub)",
+   "Paper": "3323.75",
+   "Reproduced": "3323.75",
+   "Abs diff": "0.004608098115113535",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "IN_PKTS Skewness (full)",
+   "Paper": "293.6",
+   "Reproduced": "293.6",
+   "Abs diff": "0.0027836337844746595",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "IN_PKTS Skewness (sub)",
+   "Paper": "218.59",
+   "Reproduced": "218.59",
+   "Abs diff": "0.0003050323628883689",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "IN_PKTS Kurtosis (full)",
+   "Paper": "94452.87",
+   "Reproduced": "94452.87",
+   "Abs diff": "0.0023895644262665883",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "IN_PKTS Kurtosis (sub)",
+   "Paper": "48393.98",
+   "Reproduced": "48393.98",
+   "Abs diff": "0.0038618917751591653",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "IN_PKTS Outlier Ratio (full)",
+   "Paper": "0.037913",
+   "Reproduced": "0.037913",
+   "Abs diff": "3.010003813627704e-07",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "IN_PKTS Outlier Ratio (sub)",
+   "Paper": "0.037282",
+   "Reproduced": "0.037282",
+   "Abs diff": "2.3693421605242015e-07",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "OUT_PKTS Min (full)",
+   "Paper": "1",
+   "Reproduced": "0",
+   "Abs diff": "1.0",
+   "Match": false,
+   "Explanation": "Paper's Table 5 contradicts its own Table 2: OUT_PKTS has 147,823 zeros, so its minimum cannot be 1. Observed min = 0.",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "OUT_PKTS Min (sub)",
+   "Paper": "1",
+   "Reproduced": "0",
+   "Abs diff": "1.0",
+   "Match": false,
+   "Explanation": "Same inconsistency as the full dataset (sub-sample min = 0).",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "OUT_PKTS Max (full)",
+   "Paper": "1349068",
+   "Reproduced": "1349068",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "OUT_PKTS Max (sub)",
+   "Paper": "99744",
+   "Reproduced": "99744",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "OUT_PKTS Mean (full)",
+   "Paper": "10.71",
+   "Reproduced": "10.71",
+   "Abs diff": "0.0015736249650171175",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "OUT_PKTS Mean (sub)",
+   "Paper": "9.77",
+   "Reproduced": "9.77",
+   "Abs diff": "0.0008738524311446838",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "OUT_PKTS Q1 (full)",
+   "Paper": "1",
+   "Reproduced": "1",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "OUT_PKTS Q1 (sub)",
+   "Paper": "1",
+   "Reproduced": "1",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "OUT_PKTS Q2 (full)",
+   "Paper": "4",
+   "Reproduced": "4",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "OUT_PKTS Q2 (sub)",
+   "Paper": "4",
+   "Reproduced": "4",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "OUT_PKTS Q3 (full)",
+   "Paper": "6",
+   "Reproduced": "6",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "OUT_PKTS Q3 (sub)",
+   "Paper": "6",
+   "Reproduced": "6",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "OUT_PKTS Std (full)",
+   "Paper": "1454.47",
+   "Reproduced": "1454.47",
+   "Abs diff": "0.003766754042771936",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "OUT_PKTS Std (sub)",
+   "Paper": "584.29",
+   "Reproduced": "584.29",
+   "Abs diff": "0.0026082988350708547",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "OUT_PKTS Skewness (full)",
+   "Paper": "647.2",
+   "Reproduced": "647.2",
+   "Abs diff": "0.00217689067073934",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "OUT_PKTS Skewness (sub)",
+   "Paper": "149.44",
+   "Reproduced": "149.44",
+   "Abs diff": "0.003394957138539212",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "OUT_PKTS Kurtosis (full)",
+   "Paper": "551856.99",
+   "Reproduced": "551856.99",
+   "Abs diff": "0.0014691472752019763",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "OUT_PKTS Kurtosis (sub)",
+   "Paper": "23482.0",
+   "Reproduced": "23482.0",
+   "Abs diff": "0.0013890931368223391",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "OUT_PKTS Outlier Ratio (full)",
+   "Paper": "0.018641",
+   "Reproduced": "0.018641",
+   "Abs diff": "3.381054090867419e-08",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "OUT_PKTS Outlier Ratio (sub)",
+   "Paper": "0.018861",
+   "Reproduced": "0.018861",
+   "Abs diff": "1.316679000759602e-07",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "FLOW_DURATION_MILLISECONDS Min (full)",
+   "Paper": "0",
+   "Reproduced": "0",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "FLOW_DURATION_MILLISECONDS Min (sub)",
+   "Paper": "0",
+   "Reproduced": "0",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "FLOW_DURATION_MILLISECONDS Max (full)",
+   "Paper": "4294849",
+   "Reproduced": "4294849",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "FLOW_DURATION_MILLISECONDS Max (sub)",
+   "Paper": "4294849",
+   "Reproduced": "4294849",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "FLOW_DURATION_MILLISECONDS Mean (full)",
+   "Paper": "6633.7",
+   "Reproduced": "6633.7",
+   "Abs diff": "0.0029100816800564644",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 5",
+   "Item": "FLOW_DURATION_MILLISECONDS Mean (sub)",
+   "Paper": "7555.84",
+   "Reproduced": "7555.84",
+   "Abs diff": "0.004969898193849076",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "FLOW_DURATION_MILLISECONDS Q1 (full)",
+   "Paper": "0",
+   "Reproduced": "0",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "FLOW_DURATION_MILLISECONDS Q1 (sub)",
+   "Paper": "0",
+   "Reproduced": "0",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "FLOW_DURATION_MILLISECONDS Q2 (full)",
+   "Paper": "94",
+   "Reproduced": "94",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "FLOW_DURATION_MILLISECONDS Q2 (sub)",
+   "Paper": "92",
+   "Reproduced": "92",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "FLOW_DURATION_MILLISECONDS Q3 (full)",
+   "Paper": "382",
+   "Reproduced": "382",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "FLOW_DURATION_MILLISECONDS Q3 (sub)",
+   "Paper": "383",
+   "Reproduced": "383",
+   "Abs diff": "0.0",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 0.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "FLOW_DURATION_MILLISECONDS Std (full)",
+   "Paper": "119731.99",
+   "Reproduced": "119731.99",
+   "Abs diff": "0.004361263578175567",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 6",
+   "Item": "FLOW_DURATION_MILLISECONDS Std (sub)",
+   "Paper": "132476.33",
+   "Reproduced": "132476.33",
+   "Abs diff": "0.0024850881018210202",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "FLOW_DURATION_MILLISECONDS Skewness (full)",
+   "Paper": "26.22",
+   "Reproduced": "26.22",
+   "Abs diff": "0.0038472643861133804",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "FLOW_DURATION_MILLISECONDS Skewness (sub)",
+   "Paper": "24.43",
+   "Reproduced": "24.43",
+   "Abs diff": "0.003442343218111432",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "FLOW_DURATION_MILLISECONDS Kurtosis (full)",
+   "Paper": "738.46",
+   "Reproduced": "738.46",
+   "Abs diff": "0.0030066004147784042",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "FLOW_DURATION_MILLISECONDS Kurtosis (sub)",
+   "Paper": "635.56",
+   "Reproduced": "635.56",
+   "Abs diff": "0.0043598349773219525",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "FLOW_DURATION_MILLISECONDS Outlier Ratio (full)",
+   "Paper": "0.165941",
+   "Reproduced": "0.165941",
+   "Abs diff": "7.745669097780628e-08",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Table 7",
+   "Item": "FLOW_DURATION_MILLISECONDS Outlier Ratio (sub)",
+   "Paper": "0.16585",
+   "Reproduced": "0.16585",
+   "Abs diff": "4.900294017784468e-08",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 6.0
+  },
+  {
+   "Section": "Fig 4",
+   "Item": "r(IN_BYTES,OUT_BYTES) full",
+   "Paper": "0.5",
+   "Reproduced": "0.5",
+   "Abs diff": "0.003241656556642769",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Fig 4",
+   "Item": "r(IN_BYTES,OUT_BYTES) sub",
+   "Paper": "0.01",
+   "Reproduced": "0.01",
+   "Abs diff": "0.002538814178692122",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Fig 4",
+   "Item": "r(IN_BYTES,IN_PKTS) full",
+   "Paper": "0.86",
+   "Reproduced": "0.86",
+   "Abs diff": "0.0002227332249109537",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Fig 4",
+   "Item": "r(IN_BYTES,IN_PKTS) sub",
+   "Paper": "0.98",
+   "Reproduced": "0.98",
+   "Abs diff": "0.00013861988186547602",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Fig 4",
+   "Item": "r(IN_BYTES,OUT_PKTS) full",
+   "Paper": "0.32",
+   "Reproduced": "0.32",
+   "Abs diff": "0.0005249330886546444",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Fig 4",
+   "Item": "r(IN_BYTES,OUT_PKTS) sub",
+   "Paper": "0.02",
+   "Reproduced": "0.02",
+   "Abs diff": "0.004332446229868652",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Fig 4",
+   "Item": "r(IN_BYTES,FLOW_DURATION_MILLISECONDS) full",
+   "Paper": "0.0",
+   "Reproduced": "0.0",
+   "Abs diff": "0.004943340741556703",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Fig 4",
+   "Item": "r(IN_BYTES,FLOW_DURATION_MILLISECONDS) sub",
+   "Paper": "0.01",
+   "Reproduced": "0.01",
+   "Abs diff": "0.0031627071086628112",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Fig 4",
+   "Item": "r(OUT_BYTES,IN_PKTS) full",
+   "Paper": "0.4",
+   "Reproduced": "0.4",
+   "Abs diff": "0.0010805591462753616",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Fig 4",
+   "Item": "r(OUT_BYTES,IN_PKTS) sub",
+   "Paper": "0.01",
+   "Reproduced": "0.01",
+   "Abs diff": "0.004969130630143033",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Fig 4",
+   "Item": "r(OUT_BYTES,OUT_PKTS) full",
+   "Paper": "0.73",
+   "Reproduced": "0.73",
+   "Abs diff": "0.0024590175998482344",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Fig 4",
+   "Item": "r(OUT_BYTES,OUT_PKTS) sub",
+   "Paper": "0.75",
+   "Reproduced": "0.75",
+   "Abs diff": "0.0030980637515325427",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Fig 4",
+   "Item": "r(OUT_BYTES,FLOW_DURATION_MILLISECONDS) full",
+   "Paper": "0.0",
+   "Reproduced": "0.0",
+   "Abs diff": "0.0025522888083746188",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Fig 4",
+   "Item": "r(OUT_BYTES,FLOW_DURATION_MILLISECONDS) sub",
+   "Paper": "0.0",
+   "Reproduced": "0.0",
+   "Abs diff": "0.0033304358346767067",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Fig 4",
+   "Item": "r(IN_PKTS,OUT_PKTS) full",
+   "Paper": "0.1",
+   "Reproduced": "0.1",
+   "Abs diff": "0.0016642867617952112",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Fig 4",
+   "Item": "r(IN_PKTS,OUT_PKTS) sub",
+   "Paper": "0.01",
+   "Reproduced": "0.01",
+   "Abs diff": "0.002793698754826237",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Fig 4",
+   "Item": "r(IN_PKTS,FLOW_DURATION_MILLISECONDS) full",
+   "Paper": "0.0",
+   "Reproduced": "0.0",
+   "Abs diff": "0.004192804892258185",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Fig 4",
+   "Item": "r(IN_PKTS,FLOW_DURATION_MILLISECONDS) sub",
+   "Paper": "0.0",
+   "Reproduced": "0.0",
+   "Abs diff": "0.004508795846607022",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Fig 4",
+   "Item": "r(OUT_PKTS,FLOW_DURATION_MILLISECONDS) full",
+   "Paper": "0.0",
+   "Reproduced": "0.0",
+   "Abs diff": "0.0022964495789882158",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  },
+  {
+   "Section": "Fig 4",
+   "Item": "r(OUT_PKTS,FLOW_DURATION_MILLISECONDS) sub",
+   "Paper": "0.0",
+   "Reproduced": "0.0",
+   "Abs diff": "0.002618076464784613",
+   "Match": true,
+   "Explanation": "",
+   "Decimals": 2.0
+  }
+ ],
+ "sections": [
+  {
+   "Section": "Step 1",
+   "matched": 2,
+   "checked": 2
+  },
+  {
+   "Section": "Step 2",
+   "matched": 1,
+   "checked": 1
+  },
+  {
+   "Section": "Table 2",
+   "matched": 36,
+   "checked": 36
+  },
+  {
+   "Section": "Table 3",
+   "matched": 21,
+   "checked": 21
+  },
+  {
+   "Section": "Sec 3.1.3",
+   "matched": 39,
+   "checked": 40
+  },
+  {
+   "Section": "Table 4",
+   "matched": 45,
+   "checked": 45
+  },
+  {
+   "Section": "Sec 4",
+   "matched": 1,
+   "checked": 1
+  },
+  {
+   "Section": "Table 5",
+   "matched": 26,
+   "checked": 30
+  },
+  {
+   "Section": "Table 6",
+   "matched": 40,
+   "checked": 40
+  },
+  {
+   "Section": "Table 7",
+   "matched": 30,
+   "checked": 30
+  },
+  {
+   "Section": "Fig 4",
+   "matched": 20,
+   "checked": 20
+  }
+ ],
+ "tables": {
+  "table2": [
+   {
+    "Feature": "IPV4_SRC_ADDR",
+    "Unique Values": 174,
+    "Functional Role": "Identifier",
+    "Classification": "Categorical",
+    "Zero Count": 0,
+    "Zero %": 0.0
+   },
+   {
+    "Feature": "IPV4_DST_ADDR",
+    "Unique Values": 1478,
+    "Functional Role": "Identifier",
+    "Classification": "Categorical",
+    "Zero Count": 0,
+    "Zero %": 0.0
+   },
+   {
+    "Feature": "L4_SRC_PORT",
+    "Unique Values": 38857,
+    "Functional Role": "Identifier",
+    "Classification": "Categorical",
+    "Zero Count": 6323,
+    "Zero %": 0.46
+   },
+   {
+    "Feature": "L4_DST_PORT",
+    "Unique Values": 16071,
+    "Functional Role": "Identifier",
+    "Classification": "Categorical",
+    "Zero Count": 6323,
+    "Zero %": 0.46
+   },
+   {
+    "Feature": "PROTOCOL",
+    "Unique Values": 5,
+    "Functional Role": "Predefined category",
+    "Classification": "Categorical",
+    "Zero Count": 0,
+    "Zero %": 0.0
+   },
+   {
+    "Feature": "L7_PROTO",
+    "Unique Values": 97,
+    "Functional Role": "Predefined category",
+    "Classification": "Categorical",
+    "Zero Count": 14342,
+    "Zero %": 1.04
+   },
+   {
+    "Feature": "IN_BYTES",
+    "Unique Values": 5049,
+    "Functional Role": "Quantitative data",
+    "Classification": "Numerical",
+    "Zero Count": 0,
+    "Zero %": 0.0
+   },
+   {
+    "Feature": "OUT_BYTES",
+    "Unique Values": 5140,
+    "Functional Role": "Quantitative data",
+    "Classification": "Numerical",
+    "Zero Count": 147823,
+    "Zero %": 10.72
+   },
+   {
+    "Feature": "IN_PKTS",
+    "Unique Values": 921,
+    "Functional Role": "Quantitative data",
+    "Classification": "Numerical",
+    "Zero Count": 0,
+    "Zero %": 0.0
+   },
+   {
+    "Feature": "OUT_PKTS",
+    "Unique Values": 812,
+    "Functional Role": "Quantitative data",
+    "Classification": "Numerical",
+    "Zero Count": 147823,
+    "Zero %": 10.72
+   },
+   {
+    "Feature": "TCP_FLAGS",
+    "Unique Values": 24,
+    "Functional Role": "Predefined category",
+    "Classification": "Categorical",
+    "Zero Count": 127790,
+    "Zero %": 9.27
+   },
+   {
+    "Feature": "FLOW_DURATION_MILLISECONDS",
+    "Unique Values": 28408,
+    "Functional Role": "Quantitative data",
+    "Classification": "Numerical",
+    "Zero Count": 372255,
+    "Zero %": 26.99
+   }
+  ],
+  "missing": [
+   {
+    "Column": "IPV4_SRC_ADDR",
+    "NaN": 0,
+    "Empty string": 0,
+    "Placeholder '-'": 0,
+    "Total missing": 0
+   },
+   {
+    "Column": "L4_SRC_PORT",
+    "NaN": 0,
+    "Empty string": 0,
+    "Placeholder '-'": 0,
+    "Total missing": 0
+   },
+   {
+    "Column": "IPV4_DST_ADDR",
+    "NaN": 0,
+    "Empty string": 0,
+    "Placeholder '-'": 0,
+    "Total missing": 0
+   },
+   {
+    "Column": "L4_DST_PORT",
+    "NaN": 0,
+    "Empty string": 0,
+    "Placeholder '-'": 0,
+    "Total missing": 0
+   },
+   {
+    "Column": "PROTOCOL",
+    "NaN": 0,
+    "Empty string": 0,
+    "Placeholder '-'": 0,
+    "Total missing": 0
+   },
+   {
+    "Column": "L7_PROTO",
+    "NaN": 0,
+    "Empty string": 0,
+    "Placeholder '-'": 0,
+    "Total missing": 0
+   },
+   {
+    "Column": "IN_BYTES",
+    "NaN": 0,
+    "Empty string": 0,
+    "Placeholder '-'": 0,
+    "Total missing": 0
+   },
+   {
+    "Column": "OUT_BYTES",
+    "NaN": 0,
+    "Empty string": 0,
+    "Placeholder '-'": 0,
+    "Total missing": 0
+   },
+   {
+    "Column": "IN_PKTS",
+    "NaN": 0,
+    "Empty string": 0,
+    "Placeholder '-'": 0,
+    "Total missing": 0
+   },
+   {
+    "Column": "OUT_PKTS",
+    "NaN": 0,
+    "Empty string": 0,
+    "Placeholder '-'": 0,
+    "Total missing": 0
+   },
+   {
+    "Column": "TCP_FLAGS",
+    "NaN": 0,
+    "Empty string": 0,
+    "Placeholder '-'": 0,
+    "Total missing": 0
+   },
+   {
+    "Column": "FLOW_DURATION_MILLISECONDS",
+    "NaN": 0,
+    "Empty string": 0,
+    "Placeholder '-'": 0,
+    "Total missing": 0
+   },
+   {
+    "Column": "Label",
+    "NaN": 0,
+    "Empty string": 0,
+    "Placeholder '-'": 0,
+    "Total missing": 0
+   },
+   {
+    "Column": "Attack",
+    "NaN": 0,
+    "Empty string": 0,
+    "Placeholder '-'": 0,
+    "Total missing": 0
+   }
+  ],
+  "table3": [
+   {
+    "Feature": "IPV4_SRC_ADDR",
+    "TCP/IP Layer": "Internet",
+    "Mode": "192.168.1.31",
+    "Entropy": 3.215,
+    "Max Entropy": 7.443
+   },
+   {
+    "Feature": "IPV4_DST_ADDR",
+    "TCP/IP Layer": "Internet",
+    "Mode": "192.168.1.190",
+    "Entropy": 3.598,
+    "Max Entropy": 10.529
+   },
+   {
+    "Feature": "PROTOCOL",
+    "TCP/IP Layer": "Internet",
+    "Mode": "6",
+    "Entropy": 0.474,
+    "Max Entropy": 2.322
+   },
+   {
+    "Feature": "L4_SRC_PORT",
+    "TCP/IP Layer": "Transport",
+    "Mode": "443",
+    "Entropy": 13.095,
+    "Max Entropy": 15.246
+   },
+   {
+    "Feature": "L4_DST_PORT",
+    "TCP/IP Layer": "Transport",
+    "Mode": "80",
+    "Entropy": 3.681,
+    "Max Entropy": 13.972
+   },
+   {
+    "Feature": "TCP_FLAGS",
+    "TCP/IP Layer": "Transport",
+    "Mode": "27",
+    "Entropy": 2.568,
+    "Max Entropy": 4.585
+   },
+   {
+    "Feature": "L7_PROTO",
+    "TCP/IP Layer": "Application",
+    "Mode": "7.0",
+    "Entropy": 1.825,
+    "Max Entropy": 6.6
+   }
+  ],
+  "topfreq": [
+   {
+    "Feature": "IPV4_SRC_ADDR",
+    "Rank": 1,
+    "Value": "192.168.1.31",
+    "Percent": 19.57
+   },
+   {
+    "Feature": "IPV4_SRC_ADDR",
+    "Rank": 2,
+    "Value": "192.168.1.30",
+    "Percent": 19.5
+   },
+   {
+    "Feature": "IPV4_SRC_ADDR",
+    "Rank": 3,
+    "Value": "192.168.1.36",
+    "Percent": 17.72
+   },
+   {
+    "Feature": "IPV4_SRC_ADDR",
+    "Rank": 4,
+    "Value": "192.168.1.33",
+    "Percent": 14.19
+   },
+   {
+    "Feature": "IPV4_DST_ADDR",
+    "Rank": 1,
+    "Value": "192.168.1.190",
+    "Percent": 20.85
+   },
+   {
+    "Feature": "IPV4_DST_ADDR",
+    "Rank": 2,
+    "Value": "192.168.1.184",
+    "Percent": 17.47
+   },
+   {
+    "Feature": "IPV4_DST_ADDR",
+    "Rank": 3,
+    "Value": "192.168.1.195",
+    "Percent": 13.9
+   },
+   {
+    "Feature": "IPV4_DST_ADDR",
+    "Rank": 4,
+    "Value": "192.168.1.152",
+    "Percent": 13.79
+   },
+   {
+    "Feature": "PROTOCOL",
+    "Rank": 1,
+    "Value": "6",
+    "Percent": 90.73
+   },
+   {
+    "Feature": "PROTOCOL",
+    "Rank": 2,
+    "Value": "17",
+    "Percent": 8.81
+   },
+   {
+    "Feature": "PROTOCOL",
+    "Rank": 3,
+    "Value": "2",
+    "Percent": 0.42
+   },
+   {
+    "Feature": "PROTOCOL",
+    "Rank": 4,
+    "Value": "1",
+    "Percent": 0.02
+   },
+   {
+    "Feature": "L4_SRC_PORT",
+    "Rank": 1,
+    "Value": "443",
+    "Percent": 8.2
+   },
+   {
+    "Feature": "L4_SRC_PORT",
+    "Rank": 2,
+    "Value": "80",
+    "Percent": 2.65
+   },
+   {
+    "Feature": "L4_SRC_PORT",
+    "Rank": 3,
+    "Value": "8080",
+    "Percent": 1.22
+   },
+   {
+    "Feature": "L4_SRC_PORT",
+    "Rank": 4,
+    "Value": "0",
+    "Percent": 0.46
+   },
+   {
+    "Feature": "L4_DST_PORT",
+    "Rank": 1,
+    "Value": "80",
+    "Percent": 58.56
+   },
+   {
+    "Feature": "L4_DST_PORT",
+    "Rank": 2,
+    "Value": "443",
+    "Percent": 16.91
+   },
+   {
+    "Feature": "L4_DST_PORT",
+    "Rank": 3,
+    "Value": "53",
+    "Percent": 6.14
+   },
+   {
+    "Feature": "L4_DST_PORT",
+    "Rank": 4,
+    "Value": "9197",
+    "Percent": 0.79
+   },
+   {
+    "Feature": "TCP_FLAGS",
+    "Rank": 1,
+    "Value": "27",
+    "Percent": 44.63
+   },
+   {
+    "Feature": "TCP_FLAGS",
+    "Rank": 2,
+    "Value": "18",
+    "Percent": 19.8
+   },
+   {
+    "Feature": "TCP_FLAGS",
+    "Rank": 3,
+    "Value": "0",
+    "Percent": 9.27
+   },
+   {
+    "Feature": "TCP_FLAGS",
+    "Rank": 4,
+    "Value": "17",
+    "Percent": 8.17
+   },
+   {
+    "Feature": "L7_PROTO",
+    "Rank": 1,
+    "Value": "7.0",
+    "Percent": 59.32
+   },
+   {
+    "Feature": "L7_PROTO",
+    "Rank": 2,
+    "Value": "91.0",
+    "Percent": 25.01
+   },
+   {
+    "Feature": "L7_PROTO",
+    "Rank": 3,
+    "Value": "5.0",
+    "Percent": 5.76
+   },
+   {
+    "Feature": "L7_PROTO",
+    "Rank": 4,
+    "Value": "7.178",
+    "Percent": 3.74
+   }
+  ],
+  "alloc": [
+   {
+    "Attack": "Benign",
+    "Count": 270279,
+    "Percent": 19.5957,
+    "Target": 9797
+   },
+   {
+    "Attack": "backdoor",
+    "Count": 17247,
+    "Percent": 1.2504,
+    "Target": 625
+   },
+   {
+    "Attack": "ddos",
+    "Count": 326345,
+    "Percent": 23.6606,
+    "Target": 11830
+   },
+   {
+    "Attack": "dos",
+    "Count": 17717,
+    "Percent": 1.2845,
+    "Target": 642
+   },
+   {
+    "Attack": "injection",
+    "Count": 468539,
+    "Percent": 33.97,
+    "Target": 16985
+   },
+   {
+    "Attack": "mitm",
+    "Count": 1295,
+    "Percent": 0.0939,
+    "Target": 46
+   },
+   {
+    "Attack": "password",
+    "Count": 156299,
+    "Percent": 11.332,
+    "Target": 5666
+   },
+   {
+    "Attack": "ransomware",
+    "Count": 142,
+    "Percent": 0.0103,
+    "Target": 5
+   },
+   {
+    "Attack": "scanning",
+    "Count": 21467,
+    "Percent": 1.5564,
+    "Target": 778
+   },
+   {
+    "Attack": "xss",
+    "Count": 99944,
+    "Percent": 7.2461,
+    "Target": 3623
+   }
+  ],
+  "table4": [
+   {
+    "Label": "0",
+    "Attack": "Benign",
+    "Full Count": 270279,
+    "Sub Count": 9797,
+    "Full %": 19.5957438479,
+    "Sub %": 19.5951757105,
+    "Abs Dev (pp)": "0.0005681373077592866"
+   },
+   {
+    "Label": "1",
+    "Attack": "backdoor",
+    "Full Count": 17247,
+    "Sub Count": 625,
+    "Full %": 1.2504404491,
+    "Sub %": 1.2500750045,
+    "Abs Dev (pp)": "0.0003654446055638694"
+   },
+   {
+    "Label": "1",
+    "Attack": "ddos",
+    "Full Count": 326345,
+    "Sub Count": 11830,
+    "Full %": 23.6606359578,
+    "Sub %": 23.6614196852,
+    "Abs Dev (pp)": "0.0007837274236273117"
+   },
+   {
+    "Label": "1",
+    "Attack": "dos",
+    "Full Count": 17717,
+    "Sub Count": 642,
+    "Full %": 1.284516347,
+    "Sub %": 1.2840770446,
+    "Abs Dev (pp)": "0.0004393023830659981"
+   },
+   {
+    "Label": "1",
+    "Attack": "injection",
+    "Full Count": 468539,
+    "Sub Count": 16985,
+    "Full %": 33.9699726088,
+    "Sub %": 33.9720383223,
+    "Abs Dev (pp)": "0.0020657135210910837"
+   },
+   {
+    "Label": "1",
+    "Attack": "mitm",
+    "Full Count": 1295,
+    "Sub Count": 46,
+    "Full %": 0.093889974,
+    "Sub %": 0.0920055203,
+    "Abs Dev (pp)": "0.0018844536695950542"
+   },
+   {
+    "Label": "1",
+    "Attack": "password",
+    "Full Count": 156299,
+    "Sub Count": 5666,
+    "Full %": 11.3319760976,
+    "Sub %": 11.3326799608,
+    "Abs Dev (pp)": "0.0007038632274785073"
+   },
+   {
+    "Label": "1",
+    "Attack": "ransomware",
+    "Full Count": 142,
+    "Sub Count": 5,
+    "Full %": 0.0102952713,
+    "Sub %": 0.0100006,
+    "Abs Dev (pp)": "0.00029467124439607785"
+   },
+   {
+    "Label": "1",
+    "Attack": "scanning",
+    "Full Count": 21467,
+    "Sub Count": 778,
+    "Full %": 1.5563985111,
+    "Sub %": 1.5560933656,
+    "Abs Dev (pp)": "0.0003051454988314273"
+   },
+   {
+    "Label": "1",
+    "Attack": "xss",
+    "Full Count": 99944,
+    "Sub Count": 3623,
+    "Full %": 7.2461309356,
+    "Sub %": 7.2464347861,
+    "Abs Dev (pp)": "0.00030385053701298403"
+   },
+   {
+    "Label": "",
+    "Attack": "Total (Label=1)",
+    "Full Count": 1108995,
+    "Sub Count": 40200,
+    "Full %": 80.4042561521,
+    "Sub %": 80.4048242895,
+    "Abs Dev (pp)": ""
+   },
+   {
+    "Label": "",
+    "Attack": "Total dataset records (flows)",
+    "Full Count": 1379274,
+    "Sub Count": 49997,
+    "Full %": 100.0,
+    "Sub %": 100.0,
+    "Abs Dev (pp)": ""
+   }
+  ],
+  "numeric": [
+   {
+    "Feature": "IN_BYTES",
+    "Min (Full)": 28.0,
+    "Max (Full)": 79415904.0,
+    "Mean (Full)": 1466.2291357627,
+    "Median (Full)": 458.0,
+    "Mode (Full)": 112.0,
+    "Std (Full)": 177963.1708398327,
+    "Variance (Full)": 31670890175.36749,
+    "Q1 (Full)": 112.0,
+    "Q2 (Full)": 458.0,
+    "Q3 (Full)": 554.0,
+    "Skewness (Full)": 315.7553996288,
+    "Kurtosis (Full)": 110425.0979799402,
+    "Outlier Ratio (Full)": 0.0341027236,
+    "Min (Sub)": 28.0,
+    "Max (Sub)": 20640060.0,
+    "Mean (Sub)": 1262.9697181831,
+    "Median (Sub)": 458.0,
+    "Mode (Sub)": 112.0,
+    "Std (Sub)": 97316.3876723961,
+    "Variance (Sub)": 9470479309.604088,
+    "Q1 (Sub)": 112.0,
+    "Q2 (Sub)": 458.0,
+    "Q3 (Sub)": 555.0,
+    "Skewness (Sub)": 196.7630547561,
+    "Kurtosis (Sub)": 40853.3525021598,
+    "Outlier Ratio (Sub)": 0.0330219813
+   },
+   {
+    "Feature": "OUT_BYTES",
+    "Min (Full)": 0.0,
+    "Max (Full)": 70165175.0,
+    "Mean (Full)": 2745.4341653653,
+    "Median (Full)": 696.0,
+    "Mode (Full)": 60.0,
+    "Std (Full)": 110558.9485022544,
+    "Variance (Full)": 12223281093.924152,
+    "Q1 (Full)": 60.0,
+    "Q2 (Full)": 696.0,
+    "Q3 (Full)": 2239.0,
+    "Skewness (Full)": 431.0763033547,
+    "Kurtosis (Full)": 227684.7891222847,
+    "Outlier Ratio (Full)": 0.0871074203,
+    "Min (Sub)": 0.0,
+    "Max (Sub)": 10796832.0,
+    "Mean (Sub)": 2691.2106726404,
+    "Median (Sub)": 696.0,
+    "Mode (Sub)": 60.0,
+    "Std (Sub)": 54035.3649359719,
+    "Variance (Sub)": 2919820663.763661,
+    "Q1 (Sub)": 60.0,
+    "Q2 (Sub)": 696.0,
+    "Q3 (Sub)": 2239.0,
+    "Skewness (Sub)": 169.7742534766,
+    "Kurtosis (Sub)": 32492.3895511709,
+    "Outlier Ratio (Sub)": 0.0881652899
+   },
+   {
+    "Feature": "IN_PKTS",
+    "Min (Full)": 1.0,
+    "Max (Full)": 1221043.0,
+    "Mean (Full)": 18.0082905935,
+    "Median (Full)": 4.0,
+    "Mode (Full)": 5.0,
+    "Std (Full)": 2885.740826104,
+    "Variance (Full)": 8327500.115443566,
+    "Q1 (Full)": 2.0,
+    "Q2 (Full)": 4.0,
+    "Q3 (Full)": 5.0,
+    "Skewness (Full)": 293.5972163662,
+    "Kurtosis (Full)": 94452.8723895644,
+    "Outlier Ratio (Full)": 0.037912699,
+    "Min (Sub)": 1.0,
+    "Max (Sub)": 737145.0,
+    "Mean (Sub)": 22.4149848991,
+    "Median (Sub)": 4.0,
+    "Mode (Sub)": 5.0,
+    "Std (Sub)": 3323.7546080981,
+    "Variance (Sub)": 11047344.694853457,
+    "Q1 (Sub)": 2.0,
+    "Q2 (Sub)": 4.0,
+    "Q3 (Sub)": 5.0,
+    "Skewness (Sub)": 218.5903050324,
+    "Kurtosis (Sub)": 48393.9838618918,
+    "Outlier Ratio (Sub)": 0.0372822369
+   },
+   {
+    "Feature": "OUT_PKTS",
+    "Min (Full)": 0.0,
+    "Max (Full)": 1349068.0,
+    "Mean (Full)": 10.711573625,
+    "Median (Full)": 4.0,
+    "Mode (Full)": 1.0,
+    "Std (Full)": 1454.466233246,
+    "Variance (Full)": 2115472.023652683,
+    "Q1 (Full)": 1.0,
+    "Q2 (Full)": 4.0,
+    "Q3 (Full)": 6.0,
+    "Skewness (Full)": 647.1978231093,
+    "Kurtosis (Full)": 551856.9885308527,
+    "Outlier Ratio (Full)": 0.0186409662,
+    "Min (Sub)": 0.0,
+    "Max (Sub)": 99744.0,
+    "Mean (Sub)": 9.7691261476,
+    "Median (Sub)": 4.0,
+    "Mode (Sub)": 1.0,
+    "Std (Sub)": 584.2873917012,
+    "Variance (Sub)": 341391.7561009505,
+    "Q1 (Sub)": 1.0,
+    "Q2 (Sub)": 4.0,
+    "Q3 (Sub)": 6.0,
+    "Skewness (Sub)": 149.4366050429,
+    "Kurtosis (Sub)": 23481.9986109069,
+    "Outlier Ratio (Sub)": 0.0188611317
+   },
+   {
+    "Feature": "FLOW_DURATION_MILLISECONDS",
+    "Min (Full)": 0.0,
+    "Max (Full)": 4294849.0,
+    "Mean (Full)": 6633.6970899183,
+    "Median (Full)": 94.0,
+    "Mode (Full)": 0.0,
+    "Std (Full)": 119731.9856387364,
+    "Variance (Full)": 14335748384.994583,
+    "Q1 (Full)": 0.0,
+    "Q2 (Full)": 94.0,
+    "Q3 (Full)": 382.0,
+    "Skewness (Full)": 26.2238472644,
+    "Kurtosis (Full)": 738.4630066004,
+    "Outlier Ratio (Full)": 0.1659409225,
+    "Min (Sub)": 0.0,
+    "Max (Sub)": 4294849.0,
+    "Mean (Sub)": 7555.8350301018,
+    "Median (Sub)": 92.0,
+    "Mode (Sub)": 0.0,
+    "Std (Sub)": 132476.3324850881,
+    "Variance (Sub)": 17549978668.699608,
+    "Q1 (Sub)": 0.0,
+    "Q2 (Sub)": 92.0,
+    "Q3 (Sub)": 383.0,
+    "Skewness (Sub)": 24.4334423432,
+    "Kurtosis (Sub)": 635.555640165,
+    "Outlier Ratio (Sub)": 0.165849951
+   }
+  ],
+  "corr_full": {
+   "labels": [
+    "IN_BYTES",
+    "OUT_BYTES",
+    "IN_PKTS",
+    "OUT_PKTS",
+    "FLOW_DURATION_MILLISECONDS"
+   ],
+   "values": [
+    [
+     1.0,
+     0.5032,
+     0.8602,
+     0.3195,
+     0.0049
+    ],
+    [
+     0.5032,
+     1.0,
+     0.4011,
+     0.7325,
+     0.0026
+    ],
+    [
+     0.8602,
+     0.4011,
+     1.0,
+     0.0983,
+     0.0042
+    ],
+    [
+     0.3195,
+     0.7325,
+     0.0983,
+     1.0,
+     0.0023
+    ],
+    [
+     0.0049,
+     0.0026,
+     0.0042,
+     0.0023,
+     1.0
+    ]
+   ]
+  },
+  "corr_sub": {
+   "labels": [
+    "IN_BYTES",
+    "OUT_BYTES",
+    "IN_PKTS",
+    "OUT_PKTS",
+    "FLOW_DURATION_MILLISECONDS"
+   ],
+   "values": [
+    [
+     1.0,
+     0.0125,
+     0.9801,
+     0.0157,
+     0.0068
+    ],
+    [
+     0.0125,
+     1.0,
+     0.005,
+     0.7531,
+     0.0033
+    ],
+    [
+     0.9801,
+     0.005,
+     1.0,
+     0.0072,
+     0.0045
+    ],
+    [
+     0.0157,
+     0.7531,
+     0.0072,
+     1.0,
+     0.0026
+    ],
+    [
+     0.0068,
+     0.0033,
+     0.0045,
+     0.0026,
+     1.0
+    ]
+   ]
+  },
+  "sensitivity": [
+   {
+    "k": 0,
+    "flows_removed": 0,
+    "r(IN_BYTES,OUT_BYTES)": 0.503,
+    "r(OUT_BYTES,IN_PKTS)": 0.401,
+    "r(IN_BYTES,OUT_PKTS)": 0.319
+   },
+   {
+    "k": 1,
+    "flows_removed": 2,
+    "r(IN_BYTES,OUT_BYTES)": 0.455,
+    "r(OUT_BYTES,IN_PKTS)": 0.48,
+    "r(IN_BYTES,OUT_PKTS)": 0.132
+   },
+   {
+    "k": 5,
+    "flows_removed": 8,
+    "r(IN_BYTES,OUT_BYTES)": 0.179,
+    "r(OUT_BYTES,IN_PKTS)": 0.163,
+    "r(IN_BYTES,OUT_PKTS)": 0.127
+   },
+   {
+    "k": 10,
+    "flows_removed": 17,
+    "r(IN_BYTES,OUT_BYTES)": 0.176,
+    "r(OUT_BYTES,IN_PKTS)": 0.118,
+    "r(IN_BYTES,OUT_PKTS)": 0.199
+   },
+   {
+    "k": 50,
+    "flows_removed": 85,
+    "r(IN_BYTES,OUT_BYTES)": 0.102,
+    "r(OUT_BYTES,IN_PKTS)": 0.123,
+    "r(IN_BYTES,OUT_PKTS)": 0.133
+   },
+   {
+    "k": 100,
+    "flows_removed": 178,
+    "r(IN_BYTES,OUT_BYTES)": 0.109,
+    "r(OUT_BYTES,IN_PKTS)": 0.082,
+    "r(IN_BYTES,OUT_PKTS)": 0.177
+   }
+  ],
+  "observations": [
+   {
+    "fact": "max_full_vs_sub",
+    "item": "IN_BYTES",
+    "full": 79415904,
+    "sub": 20640060,
+    "preserved": "False"
+   },
+   {
+    "fact": "max_full_vs_sub",
+    "item": "OUT_BYTES",
+    "full": 70165175,
+    "sub": 10796832,
+    "preserved": "False"
+   },
+   {
+    "fact": "max_full_vs_sub",
+    "item": "IN_PKTS",
+    "full": 1221043,
+    "sub": 737145,
+    "preserved": "False"
+   },
+   {
+    "fact": "max_full_vs_sub",
+    "item": "OUT_PKTS",
+    "full": 1349068,
+    "sub": 99744,
+    "preserved": "False"
+   },
+   {
+    "fact": "max_full_vs_sub",
+    "item": "FLOW_DURATION_MILLISECONDS",
+    "full": 4294849,
+    "sub": 4294849,
+    "preserved": "True"
+   },
+   {
+    "fact": "smallest_subset_class",
+    "item": "ransomware",
+    "full": 142,
+    "sub": 5,
+    "preserved": ""
+   },
+   {
+    "fact": "smallest_subset_class",
+    "item": "mitm",
+    "full": 1295,
+    "sub": 46,
+    "preserved": ""
+   },
+   {
+    "fact": "smallest_subset_class",
+    "item": "backdoor",
+    "full": 17247,
+    "sub": 625,
+    "preserved": ""
+   },
+   {
+    "fact": "flows_0.0.0.0_both_ips",
+    "item": "IPV4_SRC_ADDR and IPV4_DST_ADDR == 0.0.0.0",
+    "full": 309,
+    "sub": 9,
+    "preserved": ""
+   }
+  ]
+ },
+ "code": [
+  {
+   "path": "run_pipeline.py",
+   "group": "Entry points",
+   "title": "Pipeline driver",
+   "summary": "Runs the paper's five-step framework from start to finish, saves every table and figure, and checks each reproduced number against the value printed in the paper.",
+   "does": [
+    "Downloads NF-ToN-IoT V1 and the authors' published subset, or reuses local copies (--no-download).",
+    "Phase 1 (Steps 1-4): calls repro/eda.py for the overview, missing and zero values, categorical and numerical summaries, and correlations.",
+    "Phase 2 (Step 5): calls repro/downsampling.py to build the proportional stratified subset and saves it.",
+    "Compares our subset with the authors' published CSV row by row.",
+    "Saves all result tables (CSV) and draws Figures 2-4 through repro/plots.py.",
+    "Runs every paper-vs-reproduced check (repro/compare.py) and writes the Markdown reproduction report."
+   ],
+   "symbols": [
+    "main",
+    "md_table"
+   ],
+   "reads": [
+    "data/raw/extracted/<bag>/data/NF-ToN-IoT.csv",
+    "data/reference_downsampled_ubu/Martinez-Downsampled_NF-ToN-IoT_V1_Dataset_2026.csv"
+   ],
+   "writes": [
+    "results/tables/table2_feature_classification_zero_values.csv",
+    "results/tables/step2_missing_values.csv",
+    "results/tables/table3_categorical_mode_entropy.csv",
+    "results/tables/step3_top_category_frequencies.csv",
+    "results/tables/step5_class_allocation.csv",
+    "results/tables/table4_class_distribution.csv",
+    "results/tables/tables5-7_numerical_full_vs_sub.csv",
+    "results/tables/fig4_correlation_full.csv",
+    "results/tables/fig4_correlation_sub.csv",
+    "results/tables/paper_vs_reproduced_all_checks.csv",
+    "results/figures/fig2_class_distribution.png",
+    "results/figures/fig3_boxplots_log.png",
+    "results/figures/fig4_correlation_matrices.png",
+    "results/reproduction_report.md"
+   ],
+   "local_only": [
+    "data/processed/Downsampled_NF-ToN-IoT_V1_reproduced.csv"
+   ],
+   "run": "python run_pipeline.py            # first run: downloads the data\npython run_pipeline.py --no-download",
+   "views": {
+    "results/tables/table2_feature_classification_zero_values.csv": "step2",
+    "results/tables/step2_missing_values.csv": "step2",
+    "results/tables/table3_categorical_mode_entropy.csv": "step3",
+    "results/tables/step3_top_category_frequencies.csv": "step3",
+    "results/tables/step5_class_allocation.csv": "step5",
+    "results/tables/table4_class_distribution.csv": "step5",
+    "results/tables/tables5-7_numerical_full_vs_sub.csv": "step4",
+    "results/tables/fig4_correlation_full.csv": "corr",
+    "results/tables/fig4_correlation_sub.csv": "corr",
+    "results/tables/paper_vs_reproduced_all_checks.csv": "checks",
+    "results/figures/fig2_class_distribution.png": "step5",
+    "results/figures/fig3_boxplots_log.png": "step4",
+    "results/figures/fig4_correlation_matrices.png": "corr",
+    "results/reproduction_report.md": "checks"
+   },
+   "source": "\"\"\"Run the full five-step framework end to end and check it against the paper.\n\n    python run_pipeline.py              # download (if needed) + run everything\n    python run_pipeline.py --no-download\n\nOutputs\n    data/processed/Downsampled_NF-ToN-IoT_V1_reproduced.csv\n    results/tables/*.csv\n    results/figures/fig2_*.png, fig3_*.png, fig4_*.png\n    results/reproduction_report.md\n\"\"\"\nfrom __future__ import annotations\n\nimport argparse\nimport json\nimport time\n\nimport pandas as pd\n\nfrom repro import compare, config, download, downsampling, eda, plots\n\n\ndef md_table(df: pd.DataFrame, floatfmt: str = \"{:,.6g}\") -> str:\n    def fmt(v):\n        if isinstance(v, float):\n            return floatfmt.format(v)\n        if isinstance(v, (bool,)):\n            return \"✅\" if v else \"❌\"\n        return str(v)\n    head = \"| \" + \" | \".join(map(str, df.columns)) + \" |\"\n    sep = \"|\" + \"|\".join(\"---\" for _ in df.columns) + \"|\"\n    body = [\"| \" + \" | \".join(fmt(v) for v in row) + \" |\" for row in df.itertuples(index=False)]\n    return \"\\n\".join([head, sep, *body])\n\n\ndef main() -> None:\n    ap = argparse.ArgumentParser()\n    ap.add_argument(\"--no-download\", action=\"store_true\", help=\"use files already on disk\")\n    args = ap.parse_args()\n    config.ensure_dirs()\n    t0 = time.time()\n\n    # ---------------- data acquisition ---------------- #\n    if args.no_download:\n        csv = download.find_original_csv()\n        if csv is None:\n            raise SystemExit(\"original CSV not found; run without --no-download first\")\n    else:\n        csv = download.download_original()\n        download.download_reference()\n\n    full = eda.load_dataset(csv)\n    print(f\"[load] {full.shape[0]:,} rows x {full.shape[1]} columns\")\n\n    # ---------------- Phase 1: EDA ---------------- #\n    res: dict = {}\n    res[\"overview\"] = eda.dataset_overview(full)                 # Step 1\n    res[\"table2\"] = eda.feature_classification(full)             # Step 1 + 2\n    res[\"missing\"] = eda.missing_values(full)                    # Step 2\n    res[\"table3\"] = eda.categorical_summary(full)                # Step 3\n    res[\"top_freq\"] = eda.top_frequencies(full)                  # Step 3\n    res[\"num_full\"] = eda.numerical_summary(full)                # Step 4\n    res[\"corr_full\"] = eda.correlation_matrix(full)\n\n    # ---------------- Phase 2: Step 5 ---------------- #\n    alloc = downsampling.class_allocation(full[config.ATTACK_COL])\n    sub = downsampling.stratified_downsample(full)\n    sub.to_csv(config.REPRODUCED_CSV, index=False)\n    res[\"sub_n\"] = len(sub)\n    res[\"table4\"] = downsampling.class_distribution_table(full, sub)\n    res[\"num_sub\"] = eda.numerical_summary(sub)\n    res[\"corr_sub\"] = eda.correlation_matrix(sub)\n    print(f\"[step5] downsampled to {len(sub):,} rows -> {config.REPRODUCED_CSV.name}\")\n\n    ref_check = None\n    if config.REFERENCE_CSV.exists():\n        ref = eda.load_dataset(config.REFERENCE_CSV)\n        ref_check = downsampling.compare_with_reference(sub, ref)\n        print(f\"[step5] vs authors' published subset: {ref_check}\")\n\n    # ---------------- save tables ---------------- #\n    T = config.TABLES_DIR\n    res[\"table2\"].to_csv(T / \"table2_feature_classification_zero_values.csv\", index=False)\n    res[\"missing\"].to_csv(T / \"step2_missing_values.csv\", index=False)\n    res[\"table3\"].to_csv(T / \"table3_categorical_mode_entropy.csv\", index=False)\n    res[\"top_freq\"].to_csv(T / \"step3_top_category_frequencies.csv\", index=False)\n    alloc.to_csv(T / \"step5_class_allocation.csv\")\n    res[\"table4\"].to_csv(T / \"table4_class_distribution.csv\", index=False)\n    num = res[\"num_full\"].merge(res[\"num_sub\"], on=\"Feature\", suffixes=(\" (Full)\", \" (Sub)\"))\n    num.to_csv(T / \"tables5-7_numerical_full_vs_sub.csv\", index=False)\n    res[\"corr_full\"].to_csv(T / \"fig4_correlation_full.csv\")\n    res[\"corr_sub\"].to_csv(T / \"fig4_correlation_sub.csv\")\n\n    # ---------------- figures ---------------- #\n    F = config.FIGURES_DIR\n    plots.fig2_class_distribution(full, sub, F / \"fig2_class_distribution.png\")\n    plots.fig3_boxplots(full, sub, F / \"fig3_boxplots_log.png\")\n    plots.fig4_correlations(res[\"corr_full\"], res[\"corr_sub\"], F / \"fig4_correlation_matrices.png\")\n    print(\"[plots] figures written\")\n\n    # ---------------- compare with paper ---------------- #\n    checks = compare.run_all_checks(res)\n    checks.to_csv(T / \"paper_vs_reproduced_all_checks.csv\", index=False)\n    n_ok, n = int(checks[\"Match\"].sum()), len(checks)\n    mism = checks[~checks[\"Match\"]]\n\n    by_section = checks.groupby(\"Section\", sort=False)[\"Match\"].agg([\"sum\", \"count\"]).reset_index()\n    by_section.columns = [\"Section\", \"Matched\", \"Checked\"]\n\n    report = [\n        \"# Reproduction report - Martinez-Fuentes et al. (2026), IJIS 25:62\",\n        \"\",\n        f\"Generated {time.strftime('%Y-%m-%d %H:%M')} in {time.time() - t0:.0f}s from \"\n        f\"`{csv.relative_to(config.PROJECT_ROOT).as_posix()}` (SHA-1 `{config.UQ_CSV_SHA1}`).\",\n        \"\",\n        f\"**{n_ok} / {n} reported values reproduced** (equal after rounding to the paper's precision).\",\n        \"\",\n        \"## Summary by section\", \"\", md_table(by_section), \"\",\n        \"## Downsampled subset vs. the authors' published CSV (UBU, doi:10.71486/wyx0-x933)\", \"\",\n        \"```json\", json.dumps(ref_check, default=str, indent=2), \"```\", \"\",\n        \"## Values that differ from the paper\", \"\",\n        md_table(mism) if len(mism) else \"None.\", \"\",\n        \"## Dataset overview (Step 1)\", \"\", \"```json\",\n        json.dumps(res[\"overview\"], default=str, indent=2), \"```\", \"\",\n        \"## Additional observation (not reported in the paper)\", \"\",\n        f\"Flows using the unspecified IPv4 address 0.0.0.0: \"\n        f\"{eda.unspecified_ip_counts(full)}. They are not counted as zero values, \"\n        \"which follows the paper's definition.\", \"\",\n        \"## Table 2 (reproduced)\", \"\", md_table(res[\"table2\"]), \"\",\n        \"## Table 3 (reproduced)\", \"\", md_table(res[\"table3\"]), \"\",\n        \"## Table 4 (reproduced)\", \"\", md_table(res[\"table4\"]), \"\",\n        \"## Tables 5-7 (reproduced; Full)\", \"\", md_table(res[\"num_full\"]), \"\",\n        \"## Tables 5-7 (reproduced; Downsampled)\", \"\", md_table(res[\"num_sub\"]), \"\",\n        \"## Fig. 4 correlations (Full)\", \"\", md_table(res[\"corr_full\"].round(2).reset_index()), \"\",\n        \"## Fig. 4 correlations (Downsampled)\", \"\", md_table(res[\"corr_sub\"].round(2).reset_index()), \"\",\n    ]\n    (config.RESULTS_DIR / \"reproduction_report.md\").write_text(\"\\n\".join(report), encoding=\"utf-8\")\n\n    print(f\"\\n=== {n_ok}/{n} paper values reproduced ===\")\n    if len(mism):\n        print(mism.to_string(index=False))\n    print(f\"done in {time.time() - t0:.0f}s\")\n\n\nif __name__ == \"__main__\":\n    main()\n",
+   "lines": 146
+  },
+  {
+   "path": "observations.py",
+   "group": "Entry points",
+   "title": "Extra observations",
+   "summary": "Recomputes the facts we noticed during the reproduction that the paper does not report (lost correlations, maxima, tiny rare classes, 0.0.0.0 flows).",
+   "does": [
+    "Measures how the full-data correlations change when the few largest flows are removed.",
+    "Compares the maximum of every numerical feature in the full data and in the subset.",
+    "Lists the smallest classes in the subset.",
+    "Counts flows whose source and destination IP are both 0.0.0.0."
+   ],
+   "symbols": [
+    "correlation_sensitivity",
+    "main"
+   ],
+   "reads": [
+    "data/raw/extracted/<bag>/data/NF-ToN-IoT.csv",
+    "data/processed/Downsampled_NF-ToN-IoT_V1_reproduced.csv"
+   ],
+   "writes": [
+    "results/tables/observations_correlation_sensitivity.csv",
+    "results/tables/observations_summary.csv"
+   ],
+   "local_only": [],
+   "run": "python observations.py           # after run_pipeline.py",
+   "views": {
+    "results/tables/observations_correlation_sensitivity.csv": "observations",
+    "results/tables/observations_summary.csv": "observations"
+   },
+   "source": "\"\"\"Recompute the facts listed in README Section 8 (\"Observations made during\nreproduction\"), so that every number quoted there can be checked.\n\n    python observations.py      (run after run_pipeline.py has downloaded the data)\n\nWrites results/tables/observations_correlation_sensitivity.csv and\nresults/tables/observations_summary.csv, and prints a summary.\n\"\"\"\nfrom __future__ import annotations\n\nimport pandas as pd\n\nfrom repro import config, download\n\nNUM = [\"IN_BYTES\", \"OUT_BYTES\", \"IN_PKTS\", \"OUT_PKTS\"]\n\n\ndef correlation_sensitivity(df: pd.DataFrame, ks=(0, 1, 5, 10, 50, 100)) -> pd.DataFrame:\n    \"\"\"Pearson correlations after removing the k largest flows by IN_BYTES and\n    the k largest by OUT_BYTES (the union of both sets).\"\"\"\n    rows = []\n    for k in ks:\n        top = set(df[\"IN_BYTES\"].nlargest(k).index) | set(df[\"OUT_BYTES\"].nlargest(k).index) if k else set()\n        d = df.drop(index=list(top))\n        rows.append({\"k\": k, \"flows_removed\": len(top),\n                     \"r(IN_BYTES,OUT_BYTES)\": round(d[\"IN_BYTES\"].corr(d[\"OUT_BYTES\"]), 3),\n                     \"r(OUT_BYTES,IN_PKTS)\": round(d[\"OUT_BYTES\"].corr(d[\"IN_PKTS\"]), 3),\n                     \"r(IN_BYTES,OUT_PKTS)\": round(d[\"IN_BYTES\"].corr(d[\"OUT_PKTS\"]), 3)})\n    return pd.DataFrame(rows)\n\n\ndef main() -> None:\n    csv = download.find_original_csv()\n    if csv is None:\n        raise SystemExit(\"original CSV not found; run `python run_pipeline.py` first\")\n    df = pd.read_csv(csv)\n    sub = pd.read_csv(config.REPRODUCED_CSV)\n\n    sens = correlation_sensitivity(df[NUM])\n    config.TABLES_DIR.mkdir(parents=True, exist_ok=True)\n    sens.to_csv(config.TABLES_DIR / \"observations_correlation_sensitivity.csv\", index=False)\n    print(\"Correlation after removing the k largest flows (by IN_BYTES and by OUT_BYTES):\")\n    print(sens.to_string(index=False))\n\n    facts = []\n    print(\"\\nMaximum values, full vs subset:\")\n    for c in NUM + [\"FLOW_DURATION_MILLISECONDS\"]:\n        mf, ms = int(df[c].max()), int(sub[c].max())\n        print(f\"  {c:28s} {mf:>12,} {ms:>12,}  preserved={mf == ms}\")\n        facts.append({\"fact\": \"max_full_vs_sub\", \"item\": c, \"full\": mf, \"sub\": ms, \"preserved\": mf == ms})\n\n    print(\"\\nSmallest classes in the subset:\")\n    small = sub[config.ATTACK_COL].value_counts().nsmallest(3)\n    print(small.to_string())\n    for cls, n in small.items():\n        facts.append({\"fact\": \"smallest_subset_class\", \"item\": cls, \"full\": int((df[config.ATTACK_COL] == cls).sum()),\n                      \"sub\": int(n), \"preserved\": None})\n\n    both = int(((df[\"IPV4_SRC_ADDR\"] == \"0.0.0.0\") & (df[\"IPV4_DST_ADDR\"] == \"0.0.0.0\")).sum())\n    print(f\"\\nFlows with 0.0.0.0 as both source and destination IP: {both:,}\")\n    facts.append({\"fact\": \"flows_0.0.0.0_both_ips\", \"item\": \"IPV4_SRC_ADDR and IPV4_DST_ADDR == 0.0.0.0\",\n                  \"full\": both, \"sub\": int(((sub[\"IPV4_SRC_ADDR\"] == \"0.0.0.0\") & (sub[\"IPV4_DST_ADDR\"] == \"0.0.0.0\")).sum()),\n                  \"preserved\": None})\n    pd.DataFrame(facts).to_csv(config.TABLES_DIR / \"observations_summary.csv\", index=False)\n    print(\"\\nwritten: results/tables/observations_summary.csv\")\n\n\nif __name__ == \"__main__\":\n    main()\n",
+   "lines": 69
+  },
+  {
+   "path": "repro/config.py",
+   "group": "repro package",
+   "title": "Settings",
+   "summary": "One place for every path, official download address, checksum, feature group and constant, so a single edit changes the whole pipeline.",
+   "does": [
+    "Official sources: the University of Queensland download API and the University of Burgos subset URL.",
+    "The SHA-1 checksum of the official CSV, used to verify the download.",
+    "Feature typing by functional role (identifier, predefined category, quantitative), as in the paper.",
+    "Step 5 constants: target size, random seed, percentage rounding and the class concatenation order."
+   ],
+   "symbols": [
+    "ensure_dirs",
+    "UQ_DOWNLOAD_API",
+    "UQ_CSV_SHA1",
+    "UBU_REFERENCE_URL",
+    "CATEGORICAL_FEATURES",
+    "NUMERICAL_FEATURES",
+    "TARGET_SIZE",
+    "RANDOM_STATE",
+    "PERCENT_DECIMALS",
+    "CONCAT_ORDER"
+   ],
+   "reads": [],
+   "writes": [],
+   "local_only": [],
+   "run": "imported by every other module",
+   "source": "\"\"\"Central configuration: paths, dataset sources, feature groups and constants.\n\nEvery other module imports from here so that a single edit changes the whole\npipeline (e.g. a different target size or seed for a sensitivity study).\n\"\"\"\nfrom pathlib import Path\n\n# --------------------------------------------------------------------------- #\n# Paths\n# --------------------------------------------------------------------------- #\nPROJECT_ROOT = Path(__file__).resolve().parent.parent\nDATA_DIR = PROJECT_ROOT / \"data\"\nRAW_DIR = DATA_DIR / \"raw\"\nEXTRACT_DIR = RAW_DIR / \"extracted\"\nREFERENCE_DIR = DATA_DIR / \"reference_downsampled_ubu\"\nPROCESSED_DIR = DATA_DIR / \"processed\"\n\nRESULTS_DIR = PROJECT_ROOT / \"results\"\nTABLES_DIR = RESULTS_DIR / \"tables\"\nFIGURES_DIR = RESULTS_DIR / \"figures\"\n\nRAW_ZIP = RAW_DIR / \"NF-ToN-IoT.zip\"\nREFERENCE_CSV = REFERENCE_DIR / \"Martinez-Downsampled_NF-ToN-IoT_V1_Dataset_2026.csv\"\nREPRODUCED_CSV = PROCESSED_DIR / \"Downsampled_NF-ToN-IoT_V1_reproduced.csv\"\n\n# --------------------------------------------------------------------------- #\n# Official sources\n# --------------------------------------------------------------------------- #\n# NF-ToN-IoT (NetFlow V1) on the University of Queensland Research Data Manager.\n# Linked from https://staff.itee.uq.edu.au/marius/NIDS_datasets/\nUQ_DATASET_UUID = \"2ad93cd0-ef9c-11ed-827d-e762de186848\"\nUQ_DOWNLOAD_API = f\"https://api.rdm.uq.edu.au/datasets/{UQ_DATASET_UUID}/download\"\n# SHA-1 published in the BagIt manifest shipped inside the official zip.\nUQ_CSV_SHA1 = \"ee8ee11c7e08bee0fb3d8d196d5c5fd2520a44d2\"\n\n# Downsampled NF-ToN-IoT V1 published by the paper's authors (Univ. of Burgos),\n# DOI https://doi.org/10.71486/wyx0-x933 -> https://riubu.ubu.es/handle/10259/10953\nUBU_REFERENCE_URL = (\n    \"https://riubu.ubu.es/bitstream/handle/10259/10953/\"\n    \"Martinez-Downsampled_NF-ToN-IoT_V1_Dataset_2026.csv?sequence=4&isAllowed=y\"\n)\n\n# --------------------------------------------------------------------------- #\n# Dataset schema\n# --------------------------------------------------------------------------- #\nLABEL_COL = \"Label\"      # binary: 0 = Benign, 1 = Attack\nATTACK_COL = \"Attack\"    # multiclass: Benign + 9 attack types\nTARGETS = [LABEL_COL, ATTACK_COL]\n\n# Feature typing follows the paper's functional-role criterion (Sec. 3.1.1),\n# not the dtype pandas infers.\nCATEGORICAL_FEATURES = {\n    # feature: (functional role, TCP/IP layer)\n    \"IPV4_SRC_ADDR\": (\"Identifier\", \"Internet\"),\n    \"IPV4_DST_ADDR\": (\"Identifier\", \"Internet\"),\n    \"PROTOCOL\": (\"Predefined category\", \"Internet\"),\n    \"L4_SRC_PORT\": (\"Identifier\", \"Transport\"),\n    \"L4_DST_PORT\": (\"Identifier\", \"Transport\"),\n    \"TCP_FLAGS\": (\"Predefined category\", \"Transport\"),\n    \"L7_PROTO\": (\"Predefined category\", \"Application\"),\n}\nNUMERICAL_FEATURES = [\n    \"IN_BYTES\",\n    \"OUT_BYTES\",\n    \"IN_PKTS\",\n    \"OUT_PKTS\",\n    \"FLOW_DURATION_MILLISECONDS\",\n]\n\n# Row order used by the paper's Table 2.\nTABLE2_ORDER = [\n    \"IPV4_SRC_ADDR\", \"IPV4_DST_ADDR\", \"L4_SRC_PORT\", \"L4_DST_PORT\",\n    \"PROTOCOL\", \"L7_PROTO\", \"IN_BYTES\", \"OUT_BYTES\", \"IN_PKTS\",\n    \"OUT_PKTS\", \"TCP_FLAGS\", \"FLOW_DURATION_MILLISECONDS\",\n]\n\n# Placeholder tokens treated as \"missing\" in Step 2.\nMISSING_PLACEHOLDERS = [\"\", \"-\"]\n\n# --------------------------------------------------------------------------- #\n# Step 5 - proportional stratified random downsampling\n# --------------------------------------------------------------------------- #\nTARGET_SIZE = 50_000\nRANDOM_STATE = 42\n# Class percentages are rounded to this many decimals before allocation.\n# The paper does not state it, but it is the only convention among those we\n# tested that gives the published per-class counts and the 49,997 total (see README).\nPERCENT_DECIMALS = 4\n# Order in which the per-class subsets are concatenated. It does not affect any\n# statistic. This is the block order observed in the authors' published CSV,\n# so that our output can be compared to it row by row.\nCONCAT_ORDER = [\"Benign\", \"backdoor\", \"dos\", \"ddos\", \"injection\",\n                \"mitm\", \"password\", \"ransomware\", \"scanning\", \"xss\"]\n\n\ndef ensure_dirs() -> None:\n    for d in (RAW_DIR, REFERENCE_DIR, PROCESSED_DIR, TABLES_DIR, FIGURES_DIR):\n        d.mkdir(parents=True, exist_ok=True)\n",
+   "lines": 98
+  },
+  {
+   "path": "repro/download.py",
+   "group": "repro package",
+   "title": "Data download and verification",
+   "summary": "Fetches NF-ToN-IoT V1 from its official repository, extracts it safely and verifies its checksum, then fetches the authors' published subset for comparison.",
+   "does": [
+    "Asks the University of Queensland data API for a short-lived download link and fetches the zip.",
+    "Extracts the zip, refusing any file path that would escape the target folder.",
+    "Computes the SHA-1 of the CSV and stops if it differs from the published checksum.",
+    "Downloads the authors' downsampled CSV from the University of Burgos repository (used only to check our result)."
+   ],
+   "symbols": [
+    "download_original",
+    "download_reference",
+    "sha1_of",
+    "find_original_csv",
+    "_http_get"
+   ],
+   "reads": [],
+   "writes": [],
+   "local_only": [
+    "data/raw/NF-ToN-IoT.zip",
+    "data/raw/extracted/<bag>/data/NF-ToN-IoT.csv",
+    "data/reference_downsampled_ubu/Martinez-Downsampled_NF-ToN-IoT_V1_Dataset_2026.csv"
+   ],
+   "run": "python -m repro.download          # or automatically via run_pipeline.py",
+   "source": "\"\"\"Download the datasets from their official repositories and verify integrity.\n\n* NF-ToN-IoT V1  -> University of Queensland RDM (open access, BagIt zip)\n* Downsampled V1 -> University of Burgos RIUBU (used only as a reference to\n  check that our own downsampling reproduces the authors' published subset)\n\"\"\"\nfrom __future__ import annotations\n\nimport hashlib\nimport json\nimport shutil\nimport urllib.request\nimport zipfile\nfrom pathlib import Path\n\nfrom . import config\n\n_UA = {\"User-Agent\": \"nf-toniot-reproduction/1.0 (academic research)\"}\n\n\ndef _http_get(url: str, dest: Path | None = None) -> bytes | None:\n    req = urllib.request.Request(url, headers=_UA)\n    with urllib.request.urlopen(req, timeout=120) as resp:\n        if dest is None:\n            return resp.read()\n        tmp = dest.with_suffix(dest.suffix + \".part\")\n        with open(tmp, \"wb\") as fh:\n            shutil.copyfileobj(resp, fh, length=1 << 20)\n        tmp.replace(dest)\n    return None\n\n\ndef sha1_of(path: Path) -> str:\n    h = hashlib.sha1()\n    with open(path, \"rb\") as fh:\n        for chunk in iter(lambda: fh.read(1 << 20), b\"\"):\n            h.update(chunk)\n    return h.hexdigest()\n\n\ndef find_original_csv() -> Path | None:\n    hits = list(config.EXTRACT_DIR.glob(\"*/data/NF-ToN-IoT.csv\"))\n    return hits[0] if hits else None\n\n\ndef download_original(force: bool = False) -> Path:\n    \"\"\"Fetch the official NF-ToN-IoT V1 zip from UQ, extract, verify SHA-1.\"\"\"\n    config.ensure_dirs()\n    csv = find_original_csv()\n    if csv is not None and not force:\n        print(f\"[download] original CSV already present: {csv}\")\n    else:\n        if force or not config.RAW_ZIP.exists():\n            # The RDM API returns a short-lived pre-signed S3 URL.\n            meta = json.loads(_http_get(config.UQ_DOWNLOAD_API))\n            if not meta.get(\"canDownload\") or not meta.get(\"url\"):\n                raise RuntimeError(f\"UQ RDM refused the download: {meta}\")\n            print(\"[download] fetching NF-ToN-IoT V1 zip from UQ RDM ...\")\n            _http_get(meta[\"url\"], config.RAW_ZIP)\n        print(\"[download] extracting zip ...\")\n        with zipfile.ZipFile(config.RAW_ZIP) as zf:\n            for member in zf.namelist():  # guard against path traversal\n                target = (config.EXTRACT_DIR / member).resolve()\n                if config.EXTRACT_DIR.resolve() not in target.parents:\n                    raise RuntimeError(f\"unsafe path in zip: {member}\")\n            zf.extractall(config.EXTRACT_DIR)\n        csv = find_original_csv()\n        if csv is None:\n            raise FileNotFoundError(\"NF-ToN-IoT.csv not found inside the zip\")\n\n    digest = sha1_of(csv)\n    if digest != config.UQ_CSV_SHA1:\n        raise RuntimeError(f\"SHA-1 mismatch: got {digest}, expected {config.UQ_CSV_SHA1}\")\n    print(f\"[download] SHA-1 verified ({digest})\")\n    return csv\n\n\ndef download_reference(force: bool = False) -> Path:\n    \"\"\"Fetch the authors' published downsampled CSV (for verification only).\"\"\"\n    config.ensure_dirs()\n    if config.REFERENCE_CSV.exists() and not force:\n        print(f\"[download] reference CSV already present: {config.REFERENCE_CSV}\")\n    else:\n        print(\"[download] fetching authors' downsampled CSV from UBU ...\")\n        _http_get(config.UBU_REFERENCE_URL, config.REFERENCE_CSV)\n    return config.REFERENCE_CSV\n\n\nif __name__ == \"__main__\":\n    download_original()\n    download_reference()\n",
+   "lines": 91
+  },
+  {
+   "path": "repro/eda.py",
+   "group": "repro package",
+   "title": "Phase 1: exploratory analysis (Steps 1-4)",
+   "summary": "Implements the four exploratory steps of the paper, each as a function that returns a table.",
+   "does": [
+    "Step 1: dataset overview and the feature classification of Table 2.",
+    "Step 2: missing values (NaN, empty strings, '-') and zero counts.",
+    "Step 3: mode, Shannon entropy and maximum entropy of the categorical features (Table 3) and their most frequent values (Sec. 3.1.3).",
+    "Step 4: range, mean, quartiles, standard deviation, skewness, kurtosis and IQR outlier ratio (Tables 5-7), and Pearson correlations (Fig. 4)."
+   ],
+   "symbols": [
+    "load_dataset",
+    "dataset_overview",
+    "feature_classification",
+    "missing_values",
+    "categorical_summary",
+    "top_frequencies",
+    "shannon_entropy",
+    "numerical_summary",
+    "iqr_outlier_ratio",
+    "correlation_matrix",
+    "unspecified_ip_counts"
+   ],
+   "reads": [],
+   "writes": [],
+   "local_only": [],
+   "run": "called by run_pipeline.py",
+   "source": "\"\"\"Phase 1 - Exploratory Data Analysis (Steps 1-4 of the framework).\n\nEach public function takes a DataFrame and returns a tidy DataFrame / dict so\nresults can be saved, compared with the paper, or reused in later chapters.\n\"\"\"\nfrom __future__ import annotations\n\nimport numpy as np\nimport pandas as pd\nfrom scipy import stats\n\nfrom . import config\n\n\ndef load_dataset(path) -> pd.DataFrame:\n    \"\"\"Read a NF-ToN-IoT CSV, keeping IP addresses and labels as strings.\"\"\"\n    return pd.read_csv(\n        path,\n        dtype={\"IPV4_SRC_ADDR\": str, \"IPV4_DST_ADDR\": str, config.ATTACK_COL: str},\n        keep_default_na=False,  # so that '' and '-' can be inspected explicitly\n    )\n\n\n# --------------------------------------------------------------------------- #\n# Step 1 - dataset overview and feature-type analysis\n# --------------------------------------------------------------------------- #\ndef dataset_overview(df: pd.DataFrame) -> dict:\n    features = [c for c in df.columns if c not in config.TARGETS]\n    return {\n        \"n_records\": len(df),\n        \"n_attributes\": df.shape[1],\n        \"n_features\": len(features),\n        \"n_targets\": len(config.TARGETS),\n        \"label_values\": sorted(df[config.LABEL_COL].unique().tolist()),\n        \"attack_values\": sorted(df[config.ATTACK_COL].unique().tolist(), key=str.lower),\n        \"n_attack_types\": int(\n            df.loc[df[config.ATTACK_COL] != \"Benign\", config.ATTACK_COL].nunique()\n        ),\n    }\n\n\ndef feature_classification(df: pd.DataFrame) -> pd.DataFrame:\n    \"\"\"Table 2: unique values, functional role, type and zero-value counts.\"\"\"\n    rows = []\n    for feat in config.TABLE2_ORDER:\n        if feat in config.CATEGORICAL_FEATURES:\n            role, kind = config.CATEGORICAL_FEATURES[feat][0], \"Categorical\"\n        else:\n            role, kind = \"Quantitative data\", \"Numerical\"\n        col = df[feat]\n        zeros = _zero_count(col)\n        rows.append({\n            \"Feature\": feat,\n            \"Unique Values\": col.nunique(),\n            \"Functional Role\": role,\n            \"Classification\": kind,\n            \"Zero Count\": zeros,\n            \"Zero %\": round(100 * zeros / len(df), 2),\n        })\n    return pd.DataFrame(rows)\n\n\ndef _zero_count(col: pd.Series) -> int:\n    \"\"\"Cells holding the value 0 (paper's definition, Sec. 3.1.2).\n\n    String identifiers (IP addresses) are never equal to 0. Note: 309 flows use\n    the unspecified address 0.0.0.0; see ``unspecified_ip_counts``.\n    \"\"\"\n    if pd.api.types.is_numeric_dtype(col):\n        return int((col == 0).sum())\n    return int((col.astype(str).str.strip() == \"0\").sum())\n\n\ndef unspecified_ip_counts(df: pd.DataFrame) -> dict:\n    \"\"\"Extra finding not in the paper: flows using the 0.0.0.0 address.\"\"\"\n    return {c: int((df[c] == \"0.0.0.0\").sum()) for c in (\"IPV4_SRC_ADDR\", \"IPV4_DST_ADDR\")}\n\n\n# --------------------------------------------------------------------------- #\n# Step 2 - missing and zero-value analysis\n# --------------------------------------------------------------------------- #\ndef missing_values(df: pd.DataFrame) -> pd.DataFrame:\n    \"\"\"Count NaN, empty strings and placeholder tokens per column.\"\"\"\n    out = []\n    for c in df.columns:\n        col = df[c]\n        nan = int(col.isna().sum())\n        if col.dtype == object or pd.api.types.is_string_dtype(col):\n            stripped = col.astype(str).str.strip()\n            empty = int((stripped == \"\").sum())\n            placeholder = int(stripped.isin(config.MISSING_PLACEHOLDERS[1:]).sum())\n        else:\n            empty = placeholder = 0\n        out.append({\"Column\": c, \"NaN\": nan, \"Empty string\": empty,\n                    \"Placeholder '-'\": placeholder, \"Total missing\": nan + empty + placeholder})\n    return pd.DataFrame(out)\n\n\n# --------------------------------------------------------------------------- #\n# Step 3 - categorical feature analysis\n# --------------------------------------------------------------------------- #\ndef shannon_entropy(col: pd.Series) -> float:\n    \"\"\"H = -sum p log2 p over the observed category frequencies.\"\"\"\n    p = col.value_counts(normalize=True).to_numpy()\n    return float(-(p * np.log2(p)).sum())\n\n\ndef categorical_summary(df: pd.DataFrame) -> pd.DataFrame:\n    \"\"\"Table 3: TCP/IP layer, mode, Shannon entropy and maximum entropy.\"\"\"\n    rows = []\n    for feat, (_, layer) in config.CATEGORICAL_FEATURES.items():\n        col = df[feat]\n        rows.append({\n            \"Feature\": feat,\n            \"TCP/IP Layer\": layer,\n            \"Mode\": col.mode().iloc[0],\n            \"Entropy\": round(shannon_entropy(col), 3),\n            \"Max Entropy\": round(float(np.log2(col.nunique())), 3),\n        })\n    return pd.DataFrame(rows)\n\n\ndef top_frequencies(df: pd.DataFrame, k: int = 4) -> pd.DataFrame:\n    \"\"\"Most frequent values (with % of flows) for every categorical feature.\"\"\"\n    rows = []\n    for feat in config.CATEGORICAL_FEATURES:\n        vc = df[feat].value_counts(normalize=True).head(k) * 100\n        for rank, (val, pct) in enumerate(vc.items(), 1):\n            rows.append({\"Feature\": feat, \"Rank\": rank, \"Value\": val, \"Percent\": round(pct, 2)})\n    return pd.DataFrame(rows)\n\n\n# --------------------------------------------------------------------------- #\n# Step 4 - numerical feature analysis\n# --------------------------------------------------------------------------- #\ndef iqr_outlier_ratio(col: pd.Series) -> float:\n    q1, q3 = col.quantile([0.25, 0.75])\n    iqr = q3 - q1\n    lo, hi = q1 - 1.5 * iqr, q3 + 1.5 * iqr\n    return float(((col < lo) | (col > hi)).mean())\n\n\ndef numerical_summary(df: pd.DataFrame) -> pd.DataFrame:\n    \"\"\"Range, central tendency, dispersion, quartiles, shape and outliers.\n\n    Conventions (checked against the paper's tables):\n      * std/variance: sample estimator (ddof=1, pandas default)\n      * quartiles: linear interpolation (pandas default)\n      * skewness / kurtosis: population moment estimators, Fisher (excess)\n        kurtosis -> scipy.stats.skew / scipy.stats.kurtosis defaults\n    \"\"\"\n    rows = []\n    for feat in config.NUMERICAL_FEATURES:\n        x = df[feat].astype(\"float64\")\n        q1, q2, q3 = x.quantile([0.25, 0.5, 0.75])\n        rows.append({\n            \"Feature\": feat,\n            \"Min\": x.min(), \"Max\": x.max(),\n            \"Mean\": x.mean(), \"Median\": q2, \"Mode\": x.mode().iloc[0],\n            \"Std\": x.std(), \"Variance\": x.var(),\n            \"Q1\": q1, \"Q2\": q2, \"Q3\": q3,\n            \"Skewness\": float(stats.skew(x)),\n            \"Kurtosis\": float(stats.kurtosis(x)),\n            \"Outlier Ratio\": iqr_outlier_ratio(x),\n        })\n    return pd.DataFrame(rows)\n\n\ndef correlation_matrix(df: pd.DataFrame) -> pd.DataFrame:\n    \"\"\"Pearson correlation among the numerical features (Fig. 4).\"\"\"\n    return df[config.NUMERICAL_FEATURES].corr(method=\"pearson\")\n",
+   "lines": 171
+  },
+  {
+   "path": "repro/downsampling.py",
+   "group": "repro package",
+   "title": "Phase 2: downsampling (Step 5)",
+   "summary": "Builds the proportional stratified random subset with the paper's Eq. 1 and checks it against the authors' published file.",
+   "does": [
+    "Computes the target count of every class, S_c = int(P_c x 50,000), after rounding each class percentage.",
+    "Samples each class separately, without replacement, with a fixed seed, and joins the class blocks.",
+    "Builds Table 4 (class counts and percentages, full vs. subset).",
+    "Compares our subset with the published CSV: same shape, same columns, identical rows in the same order."
+   ],
+   "symbols": [
+    "class_allocation",
+    "stratified_downsample",
+    "class_distribution_table",
+    "compare_with_reference"
+   ],
+   "reads": [],
+   "writes": [],
+   "local_only": [],
+   "run": "called by run_pipeline.py",
+   "source": "\"\"\"Phase 2 - Step 5: proportional stratified random downsampling.\n\n    S_c = P_c * S_total,   P_c = p_c / 100            (paper, Eq. 1)\n\nEach class is sampled on its own, without replacement, with a fixed seed.\nThe per-class subsets are then concatenated in sorted class-label order.\n\"\"\"\nfrom __future__ import annotations\n\nimport pandas as pd\n\nfrom . import config\n\n\ndef class_allocation(\n    labels: pd.Series,\n    target_size: int = config.TARGET_SIZE,\n    percent_decimals: int | None = config.PERCENT_DECIMALS,\n) -> pd.DataFrame:\n    \"\"\"Return the target sample count S_c for every class.\n\n    ``percent_decimals`` rounds the class percentage p_c before applying Eq. 1.\n    With 4 decimals this gives exactly the counts in the paper's Table 4\n    (49,997 rows). ``None`` uses the exact proportion and gives 49,995 rows.\n    \"\"\"\n    counts = labels.value_counts().sort_index()\n    pct = counts / counts.sum() * 100\n    if percent_decimals is not None:\n        pct = pct.round(percent_decimals)\n    target = (pct / 100 * target_size).astype(int)  # int(S_c): whole rows\n    return pd.DataFrame({\"Count\": counts, \"Percent\": pct, \"Target\": target})\n\n\ndef stratified_downsample(\n    df: pd.DataFrame,\n    by: str = config.ATTACK_COL,\n    target_size: int = config.TARGET_SIZE,\n    random_state: int = config.RANDOM_STATE,\n    percent_decimals: int | None = config.PERCENT_DECIMALS,\n    order: list[str] | None = config.CONCAT_ORDER,\n) -> pd.DataFrame:\n    alloc = class_allocation(df[by], target_size, percent_decimals)\n    classes = list(alloc.index)\n    if order is not None and set(order) == set(classes):\n        classes = list(order)\n    parts = [\n        df[df[by] == cls].sample(\n            n=int(alloc.at[cls, \"Target\"]), replace=False, random_state=random_state\n        )\n        for cls in classes\n    ]\n    return pd.concat(parts, ignore_index=True)\n\n\ndef class_distribution_table(full: pd.DataFrame, sub: pd.DataFrame) -> pd.DataFrame:\n    \"\"\"Table 4: Label/Attack counts and percentages in both datasets.\"\"\"\n    keys = [config.LABEL_COL, config.ATTACK_COL]\n    f = full.groupby(keys).size().rename(\"Full Count\")\n    s = sub.groupby(keys).size().rename(\"Sub Count\")\n    t = pd.concat([f, s], axis=1).fillna(0).astype(int)\n    t = t.sort_index(level=[0, 1], key=lambda i: i.astype(str).str.lower())\n    t[\"Full %\"] = t[\"Full Count\"] / len(full) * 100\n    t[\"Sub %\"] = t[\"Sub Count\"] / len(sub) * 100\n    t[\"Abs Dev (pp)\"] = (t[\"Full %\"] - t[\"Sub %\"]).abs()\n    t = t.reset_index()\n    attack = t[t[config.LABEL_COL] == 1]\n    totals = pd.DataFrame([\n        {config.LABEL_COL: \"\", config.ATTACK_COL: \"Total (Label=1)\",\n         \"Full Count\": attack[\"Full Count\"].sum(), \"Sub Count\": attack[\"Sub Count\"].sum(),\n         \"Full %\": attack[\"Full %\"].sum(), \"Sub %\": attack[\"Sub %\"].sum(), \"Abs Dev (pp)\": None},\n        {config.LABEL_COL: \"\", config.ATTACK_COL: \"Total dataset records (flows)\",\n         \"Full Count\": len(full), \"Sub Count\": len(sub),\n         \"Full %\": 100.0, \"Sub %\": 100.0, \"Abs Dev (pp)\": None},\n    ])\n    return pd.concat([t, totals], ignore_index=True)\n\n\ndef compare_with_reference(ours: pd.DataFrame, reference: pd.DataFrame) -> dict:\n    \"\"\"Row-level check of our subset against the authors' published CSV.\"\"\"\n    same_shape = ours.shape == reference.shape\n    same_cols = list(ours.columns) == list(reference.columns)\n    identical = False\n    if same_shape and same_cols:\n        a = ours.reset_index(drop=True)\n        b = reference.reset_index(drop=True).astype(a.dtypes.to_dict())\n        identical = bool(a.equals(b))\n    return {\"our_shape\": ours.shape, \"reference_shape\": reference.shape,\n            \"same_columns\": same_cols, \"identical_rows_and_order\": identical}\n",
+   "lines": 88
+  },
+  {
+   "path": "repro/plots.py",
+   "group": "repro package",
+   "title": "Figures 2-4",
+   "summary": "Redraws the paper's three figures from our own numbers with matplotlib.",
+   "does": [
+    "Fig. 2: class proportions in the full data and in the subset.",
+    "Fig. 3: box plots of the numerical features on a log scale.",
+    "Fig. 4: the two correlation matrices side by side."
+   ],
+   "symbols": [
+    "fig2_class_distribution",
+    "fig3_boxplots",
+    "fig4_correlations"
+   ],
+   "reads": [],
+   "writes": [],
+   "local_only": [],
+   "run": "called by run_pipeline.py",
+   "source": "\"\"\"Figures 2-4 of the paper, drawn with matplotlib only.\"\"\"\nfrom __future__ import annotations\n\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt  # noqa: E402\nimport numpy as np  # noqa: E402\nimport pandas as pd  # noqa: E402\n\nfrom . import config  # noqa: E402\n\nFULL_C, SUB_C = \"#66c2a5\", \"#fc8d62\"  # teal / orange used for full vs sub\n\n\ndef fig2_class_distribution(full: pd.DataFrame, sub: pd.DataFrame, path) -> None:\n    pf = full[config.ATTACK_COL].value_counts(normalize=True) * 100\n    ps = sub[config.ATTACK_COL].value_counts(normalize=True) * 100\n    cats = sorted(pf.index, key=str.lower)\n    x, w = np.arange(len(cats)), 0.38\n    fig, ax = plt.subplots(figsize=(10, 6))\n    ax.bar(x - w / 2, pf[cats], w, label=\"NF-ToN-IoT V1 dataset\", color=\"tab:blue\")\n    ax.bar(x + w / 2, ps.reindex(cats).fillna(0), w, label=\"Downsampled dataset\", color=\"tab:orange\")\n    for xi, v in zip(x, pf[cats]):\n        ax.text(xi, v + 0.6, f\"{v:.2f}%\", ha=\"center\", fontsize=10)\n    ax.set_xticks(x, cats, rotation=45, ha=\"right\")\n    ax.set_xlabel(\"Attack Categories\")\n    ax.set_ylabel(\"Class Proportion (%)\")\n    ax.set_ylim(0, pf.max() * 1.12)\n    ax.legend(fontsize=11)\n    fig.tight_layout()\n    fig.savefig(path, dpi=300)\n    plt.close(fig)\n\n\ndef fig3_boxplots(full: pd.DataFrame, sub: pd.DataFrame, path) -> None:\n    feats = config.NUMERICAL_FEATURES\n    fig, ax = plt.subplots(figsize=(12, 7))\n    pos_full = np.arange(len(feats)) * 2.0 - 0.4\n    pos_sub = np.arange(len(feats)) * 2.0 + 0.4\n    common = dict(widths=0.75, patch_artist=True, showfliers=True,\n                  medianprops=dict(color=\"#444\"), whiskerprops=dict(color=\"#666\"),\n                  capprops=dict(color=\"#666\"),\n                  flierprops=dict(marker=\"o\", markersize=3, markerfacecolor=\"none\",\n                                  markeredgecolor=\"#555\", alpha=0.6))\n    b1 = ax.boxplot([full[f].to_numpy() for f in feats], positions=pos_full, **common)\n    b2 = ax.boxplot([sub[f].to_numpy() for f in feats], positions=pos_sub, **common)\n    for b, col in ((b1, FULL_C), (b2, SUB_C)):\n        for patch in b[\"boxes\"]:\n            patch.set_facecolor(col)\n            patch.set_edgecolor(\"#666\")\n    ax.set_yscale(\"log\")\n    ax.set_ylim(bottom=0.5)\n    ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f\"{v:,.0f}\"))\n    ax.set_xticks(np.arange(len(feats)) * 2.0, feats, rotation=45, ha=\"right\")\n    ax.grid(axis=\"y\", alpha=0.4)\n    ax.legend([b1[\"boxes\"][0], b2[\"boxes\"][0]],\n              [\"NF-ToN-IoT V1 Dataset\", \"Downsampled Dataset\"], title=\"Dataset\", loc=\"upper right\")\n    ax.set_title(\"Comparison of Distribution Shape and Outliers (Log Scale)\\n\"\n                 \"Across Numerical Features in the NF-ToN-IoT V1 Dataset and Its Downsampled Version\")\n    ax.set_xlabel(\"Numerical Feature\")\n    ax.set_ylabel(\"Feature Value (Log Scale)\")\n    fig.tight_layout()\n    fig.savefig(path, dpi=300)\n    plt.close(fig)\n\n\ndef _heatmap(ax, corr: pd.DataFrame, title: str):\n    im = ax.imshow(corr.to_numpy(), cmap=\"coolwarm\", vmin=corr.to_numpy().min(), vmax=1.0)\n    labels = list(corr.columns)\n    ax.set_xticks(range(len(labels)), labels, rotation=45, ha=\"right\")\n    ax.set_yticks(range(len(labels)), labels)\n    for i in range(len(labels)):\n        for j in range(len(labels)):\n            v = corr.iat[i, j]\n            ax.text(j, i, f\"{v:.2f}\", ha=\"center\", va=\"center\",\n                    color=\"white\" if v > 0.8 or v < 0.15 else \"black\", fontsize=10)\n    ax.set_title(title)\n    return im\n\n\ndef fig4_correlations(corr_full: pd.DataFrame, corr_sub: pd.DataFrame, path) -> None:\n    fig, axes = plt.subplots(1, 2, figsize=(16, 7))\n    im1 = _heatmap(axes[0], corr_full, \"Correlation Matrix - NF-ToN-IoT V1\")\n    im2 = _heatmap(axes[1], corr_sub, \"Correlation Matrix - Downsampled Dataset\")\n    fig.colorbar(im1, ax=axes[0], fraction=0.046)\n    fig.colorbar(im2, ax=axes[1], fraction=0.046)\n    fig.suptitle(\"Feature Correlation Matrices Comparison\\nBetween the NF-ToN-IoT V1 Dataset \"\n                 \"and Its Proportionally Downsampled Counterpart\")\n    fig.tight_layout()\n    fig.savefig(path, dpi=300)\n    plt.close(fig)\n",
+   "lines": 92
+  },
+  {
+   "path": "repro/paper_values.py",
+   "group": "repro package",
+   "title": "Numbers printed in the paper",
+   "summary": "Every value the paper reports, typed in from its Tables 2-7, Sec. 3.1.3 and Fig. 4, with the same number of decimals, so the comparison can be automatic.",
+   "does": [
+    "Holds the reported values of Tables 2, 3, 4, 5, 6 and 7, the top-frequency list and the Fig. 4 correlations.",
+    "Records the explanation of each difference we investigated (KNOWN_DISCREPANCIES)."
+   ],
+   "symbols": [
+    "TABLE2",
+    "TABLE3",
+    "TOP_FREQUENCIES",
+    "TABLE4",
+    "NUMERIC",
+    "CORRELATIONS",
+    "KNOWN_DISCREPANCIES"
+   ],
+   "reads": [],
+   "writes": [],
+   "local_only": [],
+   "run": "imported by compare.py",
+   "source": "\"\"\"Values reported in Martinez-Fuentes et al. (2026), Int. J. Inf. Secur. 25:62.\n\nTyped in by hand from Tables 2-7, Sec. 3.1.3 and Fig. 4 so the pipeline can\ncheck its output against the paper automatically. Each entry keeps the number\nof decimals printed in the paper. A comparison counts as a match when our value,\nrounded the same way, is equal to it.\n\"\"\"\nFD = \"FLOW_DURATION_MILLISECONDS\"\n\nN_RECORDS_FULL = 1_379_274\nN_RECORDS_SUB = 49_997\n\n# Table 2 -> feature: (unique values, zero count, zero %)\nTABLE2 = {\n    \"IPV4_SRC_ADDR\": (174, 0, 0.00),\n    \"IPV4_DST_ADDR\": (1478, 0, 0.00),\n    \"L4_SRC_PORT\": (38857, 6323, 0.46),\n    \"L4_DST_PORT\": (16071, 6323, 0.46),\n    \"PROTOCOL\": (5, 0, 0.00),\n    \"L7_PROTO\": (97, 14342, 1.04),\n    \"IN_BYTES\": (5049, 0, 0.00),\n    \"OUT_BYTES\": (5140, 147823, 10.72),\n    \"IN_PKTS\": (921, 0, 0.00),\n    \"OUT_PKTS\": (812, 147823, 10.72),\n    \"TCP_FLAGS\": (24, 127790, 9.27),\n    FD: (28408, 372255, 26.99),\n}\n\n# Table 3 -> feature: (mode, entropy, max entropy)\nTABLE3 = {\n    \"IPV4_SRC_ADDR\": (\"192.168.1.31\", 3.215, 7.443),\n    \"IPV4_DST_ADDR\": (\"192.168.1.190\", 3.598, 10.529),\n    \"PROTOCOL\": (\"6\", 0.474, 2.322),\n    \"L4_SRC_PORT\": (\"443\", 13.095, 15.246),\n    \"L4_DST_PORT\": (\"80\", 3.681, 13.972),\n    \"TCP_FLAGS\": (\"27\", 2.568, 4.585),\n    \"L7_PROTO\": (\"7.0\", 1.825, 6.600),\n}\n\n# Sec. 3.1.3 -> feature: [(value, % of flows), ...]\nTOP_FREQUENCIES = {\n    \"IPV4_SRC_ADDR\": [(\"192.168.1.31\", 19.57), (\"192.168.1.30\", 19.50),\n                      (\"192.168.1.36\", 17.72), (\"192.168.1.33\", 14.19)],\n    \"IPV4_DST_ADDR\": [(\"192.168.1.190\", 20.85), (\"192.168.1.184\", 17.47),\n                      (\"192.168.1.195\", 13.90), (\"192.168.1.152\", 13.79)],\n    \"PROTOCOL\": [(\"6\", 90.73), (\"17\", 8.81)],\n    \"L4_SRC_PORT\": [(\"443\", 8.20), (\"80\", 2.65), (\"8080\", 1.22)],\n    \"L4_DST_PORT\": [(\"80\", 58.56), (\"443\", 16.91), (\"53\", 6.14)],\n    \"TCP_FLAGS\": [(\"27\", 44.63), (\"18\", 19.80)],\n    \"L7_PROTO\": [(\"7.0\", 59.31), (\"91.0\", 25.01)],\n}\n\n# Table 4 -> attack: (full count, full %, sub count, sub %)\nTABLE4 = {\n    \"Benign\": (270279, 19.595744, 9797, 19.595176),\n    \"backdoor\": (17247, 1.250440, 625, 1.250075),\n    \"ddos\": (326345, 23.660636, 11830, 23.661420),\n    \"dos\": (17717, 1.284516, 642, 1.284077),\n    \"injection\": (468539, 33.969973, 16985, 33.972038),\n    \"mitm\": (1295, 0.093890, 46, 0.092006),\n    \"password\": (156299, 11.331976, 5666, 11.332680),\n    \"ransomware\": (142, 0.010295, 5, 0.010001),\n    \"scanning\": (21467, 1.556399, 778, 1.556093),\n    \"xss\": (99944, 7.246131, 3623, 7.246435),\n}\nTABLE4_ATTACK_TOTAL = (1108995, 80.404256, 40200, 80.404824)\nMAX_ABS_DEVIATION_PP = 0.00207  # Sec. 4\n\n# Tables 5-7 -> feature: {stat: (full, sub)}\nNUMERIC = {\n    \"IN_BYTES\": {\"Min\": (0, 0), \"Max\": (79415904, 20640060), \"Mean\": (1466.23, 1262.97),\n                 \"Q1\": (112, 112), \"Q2\": (458, 458), \"Q3\": (554, 555),\n                 \"Std\": (177963.17, 97316.39), \"Skewness\": (315.76, 196.76),\n                 \"Kurtosis\": (110425.10, 40853.35), \"Outlier Ratio\": (0.034103, 0.033022)},\n    \"OUT_BYTES\": {\"Min\": (0, 0), \"Max\": (70165175, 10796832), \"Mean\": (2745.43, 2691.21),\n                  \"Q1\": (60, 60), \"Q2\": (696, 696), \"Q3\": (2239, 2239),\n                  \"Std\": (110558.95, 54035.36), \"Skewness\": (431.08, 169.77),\n                  \"Kurtosis\": (227684.79, 32492.39), \"Outlier Ratio\": (0.087107, 0.088165)},\n    \"IN_PKTS\": {\"Min\": (1, 1), \"Max\": (1221043, 737145), \"Mean\": (18.01, 22.41),\n                \"Q1\": (2, 2), \"Q2\": (4, 4), \"Q3\": (5, 5),\n                \"Std\": (2885.74, 3323.75), \"Skewness\": (293.60, 218.59),\n                \"Kurtosis\": (94452.87, 48393.98), \"Outlier Ratio\": (0.037913, 0.037282)},\n    \"OUT_PKTS\": {\"Min\": (1, 1), \"Max\": (1349068, 99744), \"Mean\": (10.71, 9.77),\n                 \"Q1\": (1, 1), \"Q2\": (4, 4), \"Q3\": (6, 6),\n                 \"Std\": (1454.47, 584.29), \"Skewness\": (647.20, 149.44),\n                 \"Kurtosis\": (551856.99, 23482.00), \"Outlier Ratio\": (0.018641, 0.018861)},\n    FD: {\"Min\": (0, 0), \"Max\": (4294849, 4294849), \"Mean\": (6633.70, 7555.84),\n         \"Q1\": (0, 0), \"Q2\": (94, 92), \"Q3\": (382, 383),\n         \"Std\": (119731.99, 132476.33), \"Skewness\": (26.22, 24.43),\n         \"Kurtosis\": (738.46, 635.56), \"Outlier Ratio\": (0.165941, 0.165850)},\n}\nNUMERIC_DECIMALS = {\"Min\": 0, \"Max\": 0, \"Mean\": 2, \"Q1\": 0, \"Q2\": 0, \"Q3\": 0,\n                    \"Std\": 2, \"Skewness\": 2, \"Kurtosis\": 2, \"Outlier Ratio\": 6}\n\n# Differences we investigated and can explain. They are listed next to the\n# check in the report. The check itself stays marked as a mismatch.\nKNOWN_DISCREPANCIES = {\n    \"L7_PROTO rank 1 %\": \"Exact value is 59.3151%: the paper truncates (59.31) \"\n                         \"where standard rounding gives 59.32.\",\n    \"IN_BYTES Min (full)\": \"Paper's Table 5 contradicts its own Table 2: IN_BYTES has \"\n                           \"0 zero-valued cells, so its minimum cannot be 0. Observed min = 28.\",\n    \"IN_BYTES Min (sub)\": \"Same inconsistency as the full dataset (sub-sample min = 28).\",\n    \"OUT_PKTS Min (full)\": \"Paper's Table 5 contradicts its own Table 2: OUT_PKTS has \"\n                           \"147,823 zeros, so its minimum cannot be 1. Observed min = 0.\",\n    \"OUT_PKTS Min (sub)\": \"Same inconsistency as the full dataset (sub-sample min = 0).\",\n}\n\n# Fig. 4 -> upper triangle of the Pearson matrices, 2 decimals: (full, sub)\nCORRELATIONS = {\n    (\"IN_BYTES\", \"OUT_BYTES\"): (0.50, 0.01),\n    (\"IN_BYTES\", \"IN_PKTS\"): (0.86, 0.98),\n    (\"IN_BYTES\", \"OUT_PKTS\"): (0.32, 0.02),\n    (\"IN_BYTES\", FD): (0.00, 0.01),\n    (\"OUT_BYTES\", \"IN_PKTS\"): (0.40, 0.01),\n    (\"OUT_BYTES\", \"OUT_PKTS\"): (0.73, 0.75),\n    (\"OUT_BYTES\", FD): (0.00, 0.00),\n    (\"IN_PKTS\", \"OUT_PKTS\"): (0.10, 0.01),\n    (\"IN_PKTS\", FD): (0.00, 0.00),\n    (\"OUT_PKTS\", FD): (0.00, 0.00),\n}\n",
+   "lines": 120
+  },
+  {
+   "path": "repro/compare.py",
+   "group": "repro package",
+   "title": "Paper vs. reproduction checker",
+   "summary": "Compares each reproduced number with the paper's value. A value matches when it is equal after rounding to the number of decimals the paper prints.",
+   "does": [
+    "Rounds our value to the paper's precision and compares (numbers), or compares exactly (text such as modes).",
+    "Groups the checks by part of the paper (Table 2, Table 3, ... Fig. 4).",
+    "Attaches the recorded explanation to every mismatch, or flags it UNEXPLAINED."
+   ],
+   "symbols": [
+    "run_all_checks",
+    "Checker",
+    "_match"
+   ],
+   "reads": [],
+   "writes": [],
+   "local_only": [],
+   "run": "called by run_pipeline.py",
+   "source": "\"\"\"Check every reproduced number against the value printed in the paper.\"\"\"\nfrom __future__ import annotations\n\nimport math\n\nimport pandas as pd\n\nfrom . import paper_values as P\n\n\ndef _decimals(x) -> int:\n    s = repr(float(x)) if not isinstance(x, int) else str(x)\n    return len(s.split(\".\")[1]) if \".\" in s and not s.endswith(\".0\") else 0\n\n\ndef _match(ours: float, paper: float, decimals: int) -> bool:\n    # Equal after rounding to the paper's precision (half-ulp tolerance for\n    # floating-point rounding at the boundary).\n    return math.isclose(round(float(ours), decimals), float(paper), abs_tol=10 ** (-decimals) / 2 + 1e-12)\n\n\nclass Checker:\n    def __init__(self):\n        self.rows: list[dict] = []\n\n    def num(self, section, item, ours, paper, decimals=None):\n        d = _decimals(paper) if decimals is None else decimals\n        ok = _match(ours, paper, d)\n        self.rows.append({\"Section\": section, \"Item\": item, \"Paper\": paper,\n                          \"Reproduced\": round(float(ours), max(d, 0)) if d else int(round(float(ours))),\n                          \"Abs diff\": abs(float(ours) - float(paper)), \"Match\": ok})\n\n    def text(self, section, item, ours, paper):\n        self.rows.append({\"Section\": section, \"Item\": item, \"Paper\": paper,\n                          \"Reproduced\": ours, \"Abs diff\": None, \"Match\": str(ours) == str(paper)})\n\n    def frame(self) -> pd.DataFrame:\n        df = pd.DataFrame(self.rows)\n        df[\"Explanation\"] = [\n            \"\" if ok else P.KNOWN_DISCREPANCIES.get(item, \"UNEXPLAINED\")\n            for item, ok in zip(df[\"Item\"], df[\"Match\"])\n        ]\n        return df\n\n\ndef run_all_checks(res: dict) -> pd.DataFrame:\n    c = Checker()\n    c.num(\"Step 1\", \"records (full)\", res[\"overview\"][\"n_records\"], P.N_RECORDS_FULL, 0)\n    c.num(\"Step 1\", \"attributes\", res[\"overview\"][\"n_attributes\"], 14, 0)\n    c.num(\"Step 2\", \"missing cells (any kind)\", res[\"missing\"][\"Total missing\"].sum(), 0, 0)\n\n    t2 = res[\"table2\"].set_index(\"Feature\")\n    for f, (u, z, zp) in P.TABLE2.items():\n        c.num(\"Table 2\", f\"{f} unique\", t2.at[f, \"Unique Values\"], u, 0)\n        c.num(\"Table 2\", f\"{f} zero count\", t2.at[f, \"Zero Count\"], z, 0)\n        c.num(\"Table 2\", f\"{f} zero %\", t2.at[f, \"Zero %\"], zp, 2)\n\n    t3 = res[\"table3\"].set_index(\"Feature\")\n    for f, (mode, h, hmax) in P.TABLE3.items():\n        c.text(\"Table 3\", f\"{f} mode\", str(t3.at[f, \"Mode\"]), mode)\n        c.num(\"Table 3\", f\"{f} entropy\", t3.at[f, \"Entropy\"], h, 3)\n        c.num(\"Table 3\", f\"{f} max entropy\", t3.at[f, \"Max Entropy\"], hmax, 3)\n\n    top = res[\"top_freq\"]\n    for f, pairs in P.TOP_FREQUENCIES.items():\n        sub = top[top[\"Feature\"] == f].reset_index(drop=True)\n        for i, (val, pct) in enumerate(pairs):\n            c.text(\"Sec 3.1.3\", f\"{f} rank {i + 1} value\", str(sub.at[i, \"Value\"]), val)\n            c.num(\"Sec 3.1.3\", f\"{f} rank {i + 1} %\", sub.at[i, \"Percent\"], pct, 2)\n\n    t4 = res[\"table4\"].set_index(\"Attack\")\n    for a, (fc, fp, sc, sp) in P.TABLE4.items():\n        c.num(\"Table 4\", f\"{a} full count\", t4.at[a, \"Full Count\"], fc, 0)\n        c.num(\"Table 4\", f\"{a} full %\", t4.at[a, \"Full %\"], fp, 6)\n        c.num(\"Table 4\", f\"{a} sub count\", t4.at[a, \"Sub Count\"], sc, 0)\n        c.num(\"Table 4\", f\"{a} sub %\", t4.at[a, \"Sub %\"], sp, 6)\n    tot = t4.loc[\"Total (Label=1)\"]\n    for name, ours, paper, d in zip([\"full count\", \"full %\", \"sub count\", \"sub %\"],\n                                    [tot[\"Full Count\"], tot[\"Full %\"], tot[\"Sub Count\"], tot[\"Sub %\"]],\n                                    P.TABLE4_ATTACK_TOTAL, [0, 6, 0, 6]):\n        c.num(\"Table 4\", f\"Total (Label=1) {name}\", ours, paper, d)\n    c.num(\"Table 4\", \"Total records (sub)\", res[\"sub_n\"], P.N_RECORDS_SUB, 0)\n    c.num(\"Sec 4\", \"max |class % deviation| (pp)\",\n          res[\"table4\"][\"Abs Dev (pp)\"].max(), P.MAX_ABS_DEVIATION_PP, 5)\n\n    nf, ns = res[\"num_full\"].set_index(\"Feature\"), res[\"num_sub\"].set_index(\"Feature\")\n    for f, stats in P.NUMERIC.items():\n        for stat, (pf, ps) in stats.items():\n            d = P.NUMERIC_DECIMALS[stat]\n            tbl = \"Table 5\" if stat in (\"Min\", \"Max\", \"Mean\") else (\n                \"Table 6\" if stat in (\"Q1\", \"Q2\", \"Q3\", \"Std\") else \"Table 7\")\n            c.num(tbl, f\"{f} {stat} (full)\", nf.at[f, stat], pf, d)\n            c.num(tbl, f\"{f} {stat} (sub)\", ns.at[f, stat], ps, d)\n\n    for (a, b), (pf, ps) in P.CORRELATIONS.items():\n        c.num(\"Fig 4\", f\"r({a},{b}) full\", res[\"corr_full\"].at[a, b], pf, 2)\n        c.num(\"Fig 4\", f\"r({a},{b}) sub\", res[\"corr_sub\"].at[a, b], ps, 2)\n\n    return c.frame()\n",
+   "lines": 99
+  },
+  {
+   "path": "requirements.txt",
+   "group": "Setup",
+   "title": "Python dependencies",
+   "summary": "Packages needed to run the code. pandas, NumPy, SciPy and matplotlib are used for the reproduction; scikit-learn, XGBoost and LightGBM are used only by the follow-up work (Task 2).",
+   "does": [],
+   "symbols": [],
+   "reads": [],
+   "writes": [],
+   "local_only": [],
+   "run": "pip install -r requirements.txt",
+   "source": "pandas>=2.0\nnumpy>=1.24\nscipy>=1.10\nmatplotlib>=3.7\nscikit-learn>=1.4\nxgboost>=2.0\nlightgbm>=4.0\n",
+   "lines": 7
+  }
+ ]
+}

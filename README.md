@@ -1,6 +1,6 @@
 <div align="center">
 
-# IoT-Attacks
+# IoT-Semester-Project
 
 ### Reproducing and improving a preprocessing framework for ML-based IoT intrusion detection on NF-ToN-IoT
 
@@ -46,6 +46,8 @@ This project has two tasks.
 - The 5 remaining differences are errors or inconsistencies **inside the paper itself**: one rounding slip and two minimum values that contradict the paper's own Table 2. See [Section 6](#6-differences-from-the-paper).
 - Our downsampled dataset is **identical** to the one the authors published: all **49,997 rows, in the same order**.
 - Figures 2, 3 and 4 of the paper are regenerated.
+
+**Interactive report.** The folder [`web/`](web/) is a static website that presents the whole reproduction for a reader who has not seen the code: the paper, the dataset, every code file with its purpose and source, the results step by step, all 266 paper-vs-reproduced checks, the discrepancies and the conclusion. Every number it shows is loaded from `results/` (see [How to run](#11-how-to-run) to preview it or deploy it on Vercel).
 
 ---
 
@@ -253,7 +255,7 @@ These details had to be worked out to reproduce the published numbers exactly.
 
 ## 8. Observations made during reproduction
 
-These are facts from the reproduced numbers. They motivate Task 2. Every number in this section is recomputed by [`observations.py`](observations.py), which writes [`observations_correlation_sensitivity.csv`](results/tables/observations_correlation_sensitivity.csv).
+These are facts from the reproduced numbers. They motivate Task 2. Every number in this section is recomputed by [`observations.py`](observations.py), which writes [`observations_correlation_sensitivity.csv`](results/tables/observations_correlation_sensitivity.csv) and [`observations_summary.csv`](results/tables/observations_summary.csv).
 
 1. **Some correlations are lost, not just "attenuated".** The paper calls these changes attenuation and concludes that the "correlation structures remained consistent". In the subset, however, IN_BYTES–OUT_BYTES drops from 0.50 to 0.01, OUT_BYTES–IN_PKTS from 0.40 to 0.01 and IN_BYTES–OUT_PKTS from 0.32 to 0.02 ([Section 5.6](#56-step-4-correlations-full-vs-subset-paper-fig-4)).
    The full-data values are driven by a handful of extreme flows, which a 3.6% sample is unlikely to contain:
@@ -334,11 +336,14 @@ All 16 configurations of E6 (5 seeds each) are reported in `results/leaf/tables/
 ## 10. Repository structure
 
 ```
-IoT-Attacks/
+IoT-Semester-Project/
 ├── README.md                     this file
 ├── requirements.txt              Python dependencies
 ├── run_pipeline.py               Task 1 entry point: download → Steps 1–5 → figures → comparison report
 ├── observations.py               recomputes the observations in README Section 8
+├── web/                          interactive report website (static; data in web/data/report.json)
+├── tools/build_web_data.py       builds web/data/report.json from results/ (no hand-typed numbers)
+├── vercel.json                   Vercel settings: serve web/ as a static site
 ├── run_leaf.py                   Task 2 entry point: LEAF experiments E1–E6b
 ├── analyze_leaf.py               Task 2 analysis of E1–E5 (tables, figures)
 ├── LEAF_README.md                Task 2 experiment documentation and findings F1–F8
@@ -375,13 +380,14 @@ IoT-Attacks/
 **Requirements:** Python ≥ 3.11 (tested on 3.13) and about 150 MB of free disk space for the downloaded data.
 
 ```bash
-git clone https://github.com/ali-Hamza817/IoT-Attacks.git
-cd IoT-Attacks
+git clone https://github.com/ali-Hamza817/IoT-Semester-Project.git
+cd IoT-Semester-Project
 pip install -r requirements.txt
 
 python run_pipeline.py                # download the data (first run only), verify SHA-1, run Steps 1–5
-python run_pipeline.py --no-download  # rerun with the data already on disk (about 15 s)
+python run_pipeline.py --no-download  # rerun with the data already on disk (under a minute)
 python observations.py                # recompute the Section 8 observations
+python tools/build_web_data.py        # rebuild the report website's data from results/
 
 # Task 2 (needs the data downloaded by run_pipeline.py)
 python run_leaf.py all                # E1–E5 (several hours; resumable)
@@ -398,6 +404,18 @@ The pipeline:
 4. compares all 266 reported values with the paper and writes `results/reproduction_report.md`.
 
 Tested with Python 3.13.0, pandas 3.0.3, NumPy 2.4.6, SciPy 1.17.1 and Matplotlib 3.10.9.
+
+### The report website
+
+Preview it locally (it loads its data with `fetch`, so open it through a web server, not as a file):
+
+```bash
+python -m http.server 8000 --directory web    # then open http://localhost:8000
+```
+
+Deploy it on Vercel: import this repository in Vercel and deploy. `vercel.json` tells Vercel there is no build step and that the site is the `web/` folder, so no setting needs to be changed. After re-running the pipeline, run `python tools/build_web_data.py`, commit, and push: Vercel redeploys automatically.
+
+Links can open a specific view, e.g. `#results/step5` (Step 5 tab) or `#code/repro/eda.py` (that file in the code explorer).
 
 ---
 

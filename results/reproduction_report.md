@@ -1,6 +1,6 @@
 # Reproduction report - Martinez-Fuentes et al. (2026), IJIS 25:62
 
-Generated 2026-11-17 14:15 in 11s from `data/raw/extracted/7ca78ae35fa4961a_MOHANAD_A4706/data/NF-ToN-IoT.csv` (SHA-1 `ee8ee11c7e08bee0fb3d8d196d5c5fd2520a44d2`).
+Generated 2026-11-27 19:26 in 28s from `data/raw/extracted/7ca78ae35fa4961a_MOHANAD_A4706/data/NF-ToN-IoT.csv` (SHA-1 `ee8ee11c7e08bee0fb3d8d196d5c5fd2520a44d2`).
 
 **261 / 266 reported values reproduced** (equal after rounding to the paper's precision).
 

@@ -1,0 +1,10 @@
+fact,item,full,sub,preserved
+max_full_vs_sub,IN_BYTES,79415904,20640060,False
+max_full_vs_sub,OUT_BYTES,70165175,10796832,False
+max_full_vs_sub,IN_PKTS,1221043,737145,False
+max_full_vs_sub,OUT_PKTS,1349068,99744,False
+max_full_vs_sub,FLOW_DURATION_MILLISECONDS,4294849,4294849,True
+smallest_subset_class,ransomware,142,5,
+smallest_subset_class,mitm,1295,46,
+smallest_subset_class,backdoor,17247,625,
+flows_0.0.0.0_both_ips,IPV4_SRC_ADDR and IPV4_DST_ADDR == 0.0.0.0,309,9,

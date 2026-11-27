@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reproduction Report – NF-ToN-IoT Preprocessing Framework</title>
+<meta name="description" content="Independent reproduction of Martinez-Fuentes et al. (2026), 'Toward AI-driven IoT cybersecurity: A preprocessing framework for benchmark datasets', on the NF-ToN-IoT V1 dataset.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232a78d6'/%3E%3Cpath d='M9 16.5l4.5 4.5L23 11.5' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>
+  try { var t = localStorage.getItem("theme"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+</script>
+</head>
+<body>
+
+<header class="topbar">
+  <button class="btn icon-btn menu-btn" id="menuBtn" aria-label="Open navigation">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
+  <div class="brand">
+    <div class="brand-mark">R</div>
+    <div class="brand-text"><b>Reproduction Report</b><span>Martinez-Fuentes et al. (2026) · NF-ToN-IoT V1</span></div>
+  </div>
+  <div class="spacer"></div>
+  <a class="btn" href="https://github.com/ali-Hamza817/IoT-Semester-Project" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
+    <span class="hide-sm">Code on GitHub</span>
+  </a>
+  <button class="btn icon-btn" id="themeBtn" aria-label="Switch light or dark theme" title="Light / dark">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+  </button>
+</header>
+
+<div class="layout">
+  <nav class="sidebar" id="sidebar" aria-label="Report sections">
+    <div class="label">Report</div>
+    <ul class="nav">
+      <li><a href="#summary">Summary</a></li>
+      <li><a href="#paper">The paper</a></li>
+      <li><a href="#dataset">The dataset</a></li>
+      <li><a href="#method">How it was reproduced</a></li>
+      <li><a href="#code">Code files</a></li>
+      <li><a href="#results">Results, step by step</a></li>
+      <li><a href="#checks">All checks</a></li>
+      <li><a href="#discrepancies">Discrepancies</a></li>
+      <li><a href="#observations">Beyond the numbers</a></li>
+      <li><a href="#conclusion">Conclusion</a></li>
+      <li><a href="#run">Run it yourself</a></li>
+    </ul>
+    <div class="side-card">
+      <b>Last pipeline run</b><br>
+      <span data-f="run_generated"></span> · <span data-f="run_seconds"></span> s<br>
+      <span data-f="n_ok"></span>/<span data-f="n_checks"></span> values reproduced
+    </div>
+  </nav>
+
+  <main id="main">
+    <div class="loading" id="loading">Loading the report data…</div>
+    <div id="content" hidden>
+
+    <!-- ===================================================== 1. SUMMARY -->
+    <section class="block hero" id="summary">
+      <div class="kicker">Task 1 · Reproduction</div>
+      <h1>Reproducing a preprocessing framework for IoT intrusion-detection data</h1>
+      <p class="lead">An independent, from-scratch reproduction of Martinez-Fuentes, Arroyo, Granados López and Herrero (2026), <em>“Toward AI-driven IoT cybersecurity: A preprocessing framework for benchmark datasets”</em>, International Journal of Information Security 25:62, on the NF-ToN-IoT V1 dataset.</p>
+      <div class="byline">
+        <span>Prepared by <b>Ali Hamza</b></span>
+        <span>MS Software Engineering (MSSE-32), Military College of Signals, NUST</span>
+        <span>Internet of Things · semester project</span>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><div class="v"><span data-f="n_ok"></span><small> / <span data-f="n_checks"></span></small></div>
+          <div class="t">numbers printed in the paper reproduced exactly (<span data-f="pct_ok"></span>%)</div></div>
+        <div class="stat"><div class="v" data-f="n_sub" data-fmt="int"></div>
+          <div class="t">rows in our downsampled dataset, identical row for row to the file the authors published</div></div>
+        <div class="stat"><div class="v" data-f="n_mismatch"></div>
+          <div class="t">values differ, all traced to inconsistencies inside the paper (<span data-f="n_unexplained"></span> unexplained)</div></div>
+        <div class="stat"><div class="v" data-f="n_full" data-fmt="int"></div>
+          <div class="t">network flows downloaded from the official source, checksum verified</div></div>
+      </div>
+
+      <div class="callout good">
+        <h4>Verdict: the paper’s results reproduce</h4>
+        <p>Every table and figure of the paper was rebuilt from its text alone; the authors released no code. <span data-f="n_ok"></span> of the <span data-f="n_checks"></span> values the paper prints come out the same, and the downsampled dataset we generate is identical to the authors’ published file, row for row and in the same order.</p>
+        <p>The <span data-f="n_mismatch"></span> values that differ are a rounding slip and four minimums that contradict the paper’s own Table 2 (<a href="#discrepancies">details</a>). Separately, two statements in the paper’s discussion are not supported by its own numbers (<a href="#observations">details</a>).</p>
+      </div>
+    </section>
+
+    <!-- ===================================================== 2. PAPER -->
+    <section class="block" id="paper">
+      <div class="kicker">Section 2</div>
+      <h2>The paper</h2>
+      <p class="lead">What the paper proposes, the questions it asks, and the results it reports.</p>
+
+      <div class="card cite">
+        <div class="title">Toward AI-driven IoT cybersecurity: A preprocessing framework for benchmark datasets</div>
+        <div>Virginia Martinez-Fuentes, Angel Arroyo, Diego Granados López, Álvaro Herrero (University of Burgos, Spain)</div>
+        <dl class="meta-list">
+          <dt>Journal</dt><dd>International Journal of Information Security, vol. 25, article 62 (2026)</dd>
+          <dt>DOI</dt><dd><a href="https://doi.org/10.1007/s10207-026-01235-z" target="_blank" rel="noopener">10.1007/s10207-026-01235-z</a></dd>
+          <dt>Dates</dt><dd>Received 26 Nov 2025 · accepted 16 Feb 2026 · published 26 Feb 2026</dd>
+          <dt>Licence</dt><dd>Open access, CC BY-NC-ND 4.0</dd>
+        </dl>
+      </div>
+
+      <h3>The problem it addresses</h3>
+      <p>Machine-learning models for IoT intrusion detection are trained and evaluated on public benchmark datasets. Before any model is trained, those datasets have to be understood and prepared. The paper argues that this preparation stage is rarely done in a systematic, reproducible way, and that the datasets are large enough to make every experiment expensive.</p>
+      <p>It therefore proposes a <b>five-step preprocessing framework</b>: four steps of exploratory data analysis, followed by one step that shrinks the dataset with <b>proportional stratified random downsampling</b> while keeping the share of every class. It demonstrates the framework on NF-ToN-IoT V1 and publishes the reduced dataset.</p>
+
+      <h3>Research questions</h3>
+      <div class="card rq">
+        <b>RQ1</b><span>What are the distributional characteristics of the NF-ToN-IoT V1 dataset?</span>
+        <b>RQ2</b><span>Can a proportional downsampling approach preserve the distributional characteristics and relative class frequencies of the original dataset?</span>
+      </div>
+
+      <h3>The five-step framework</h3>
+      <div class="phases">
+        <div class="phase">
+          <div class="ph-title">Phase 1 · Exploratory data analysis</div>
+          <div class="phase-steps">
+            <div class="pstep"><div class="n">STEP 1</div><div class="h">Dataset overview and feature types</div><div class="d">Records, attributes, labels; each feature classed as categorical or numerical by its role.</div></div>
+            <div class="pstep"><div class="n">STEP 2</div><div class="h">Missing and zero values</div><div class="d">NaN, empty strings and “-” placeholders; count of zero values per feature.</div></div>
+            <div class="pstep"><div class="n">STEP 3</div><div class="h">Categorical features</div><div class="d">TCP/IP layer, mode, Shannon entropy against its maximum, most frequent values.</div></div>
+            <div class="pstep"><div class="n">STEP 4</div><div class="h">Numerical features</div><div class="d">Range, mean, quartiles, spread, skewness, kurtosis, IQR outliers, correlations.</div></div>
+          </div>
+        </div>
+        <div class="phase">
+          <div class="ph-title">Phase 2 · Preprocessing</div>
+          <div class="phase-steps">
+            <div class="pstep"><div class="n">STEP 5</div><div class="h">Proportional downsampling</div><div class="d">S<sub>c</sub> = P<sub>c</sub> × <span data-f="target_size" data-fmt="int"></span> rows per class, sampled per class with seed <span data-f="random_state"></span>, then validated.</div></div>
+          </div>
+        </div>
+      </div>
+
+      <h3>What the paper reports</h3>
+      <ul class="clean">
+        <li><b>Step 1.</b> NF-ToN-IoT V1 has <span data-c="Step 1|records (full)|paper" data-fmt="int"></span> flows with <span data-c="Step 1|attributes|paper"></span> attributes: <span data-f="n_features"></span> NetFlow features and <span data-f="n_targets"></span> labels (binary <code>Label</code>, multiclass <code>Attack</code> with Benign and <span data-f="n_attack_types"></span> attack types).</li>
+        <li><b>Step 2.</b> No missing values (<span data-c="Step 2|missing cells (any kind)|paper"></span> missing cells). Zero values are kept as valid; for example <code>FLOW_DURATION_MILLISECONDS</code> is zero in <span data-c="Table 2|FLOW_DURATION_MILLISECONDS zero %|paper"></span>% of flows (Table 2).</li>
+        <li><b>Step 3.</b> Categorical features are dominated by a few values, e.g. destination port 80 in <span data-c="Sec 3.1.3|L4_DST_PORT rank 1 %|paper"></span>% of flows and TCP in <span data-c="Sec 3.1.3|PROTOCOL rank 1 %|paper"></span>% (Table 3, Sec. 3.1.3).</li>
+        <li><b>Step 4.</b> All numerical features are strongly right-skewed and heavy-tailed (Tables 5–7).</li>
+        <li><b>Step 5.</b> The downsampled dataset has <span data-c="Table 4|Total records (sub)|paper" data-fmt="int"></span> rows (<span data-f="pct_sub"></span>% of the original). Class proportions are kept, with a maximum absolute deviation of <span data-c="Sec 4|max |class % deviation| (pp)|paper"></span> percentage points (Table 4, Fig. 2).</li>
+        <li><b>Validation claims.</b> The paper states that the minimum and maximum values were preserved for all features, that the strongest correlations were kept (IN_BYTES–IN_PKTS <span data-c="Fig 4|r(IN_BYTES,IN_PKTS) full|paper" data-fmt="dec2"></span> → <span data-c="Fig 4|r(IN_BYTES,IN_PKTS) sub|paper" data-fmt="dec2"></span>), and that moderate ones were “attenuated” (IN_BYTES–OUT_BYTES <span data-c="Fig 4|r(IN_BYTES,OUT_BYTES) full|paper" data-fmt="dec2"></span> → <span data-c="Fig 4|r(IN_BYTES,OUT_BYTES) sub|paper" data-fmt="dec2"></span>). It concludes that the subset is representative and useful for AI modelling.</li>
+        <li><b>No model is trained.</b> scikit-learn appears in the paper’s Table 1 only as future work.</li>
+      </ul>
+    </section>
+
+    <!-- ===================================================== 3. DATASET -->
+    <section class="block" id="dataset">
+      <div class="kicker">Section 3</div>
+      <h2>The dataset</h2>
+      <p class="lead">NF-ToN-IoT V1, the NetFlow version of the ToN-IoT testbed traffic, published by the University of Queensland (Sarhan, Layeghy, Moustafa and Portmann, 2021). The original traffic was converted to NetFlow v9 records with the nProbe tool.</p>
+
+      <div class="grid-2">
+        <div class="card">
+          <h4 style="margin-top:0">At a glance (as downloaded)</h4>
+          <dl class="meta-list" id="datasetFacts"></dl>
+        </div>
+        <div class="card">
+          <h4 style="margin-top:0">How the data was obtained</h4>
+          <ol class="steps small">
+            <li>The University of Queensland data repository API returns a short-lived download link for the official NF-ToN-IoT V1 archive.</li>
+            <li>The zip is downloaded and extracted; any file path that would escape the target folder is refused.</li>
+            <li>The SHA-1 checksum of <code>NF-ToN-IoT.csv</code> is computed and compared with the published value. The pipeline stops if they differ.</li>
+            <li>The authors’ own downsampled file is downloaded from the University of Burgos repository (<a href="https://doi.org/10.71486/wyx0-x933" target="_blank" rel="noopener">doi:10.71486/wyx0-x933</a>). It is used <b>only</b> to check our result, never as input.</li>
+          </ol>
+          <p class="small muted" style="margin:10px 0 0">All of this is automatic in <code>repro/download.py</code>. The data is not stored in the repository: its licence allows non-commercial use, not redistribution.</p>
+        </div>
+      </div>
+
+      <h3>The <span data-f="n_features"></span> features</h3>
+      <p>The paper classifies features by their <em>role</em> in network traffic, not by the data type the CSV happens to use. Port numbers, for example, are numbers but are treated as categorical identifiers.</p>
+      <div id="featureTable"></div>
+
+      <h3>The <span data-f="n_classes"></span> classes</h3>
+      <p>The <code>Attack</code> column holds Benign plus <span data-f="n_attack_types"></span> attack types. The data is heavily imbalanced: the largest class has thousands of times more flows than the smallest.</p>
+      <div id="classTable"></div>
+    </section>
+
+    <!-- ===================================================== 4. METHOD -->
+    <section class="block" id="method">
+      <div class="kicker">Section 4</div>
+      <h2>How it was reproduced</h2>
+      <p class="lead">The authors did not publish code, so the whole pipeline was written from the paper’s text, using the same libraries it lists (pandas, NumPy, SciPy, matplotlib).</p>
+
+      <div class="grid-3">
+        <div class="card"><h4 style="margin-top:0">1 · Rebuild every step</h4><p class="small" style="margin:0">Each of the five steps is a separate Python function that returns a table, exactly as described in the paper.</p></div>
+        <div class="card"><h4 style="margin-top:0">2 · Type in the paper’s numbers</h4><p class="small" style="margin:0">Every value printed in Tables 2–7, Sec. 3.1.3 and Fig. 4 is stored in <code>repro/paper_values.py</code> with its printed number of decimals.</p></div>
+        <div class="card"><h4 style="margin-top:0">3 · Compare automatically</h4><p class="small" style="margin:0">A value counts as reproduced when ours, rounded to the paper’s decimals, is equal to the paper’s. Text values (modes, top categories) must match exactly.</p></div>
+      </div>
+
+      <h3>The pipeline</h3>
+      <p>One command, <code>python run_pipeline.py</code>, runs everything in this order. Click a step to open that file in the code section.</p>
+      <ol class="flow" id="pipelineFlow"></ol>
+
+      <h3>Details the paper does not state</h3>
+      <p>Four choices had to be worked out to match the published numbers exactly. Each is recorded in the code.</p>
+      <div class="verdict-list">
+        <div class="card"><b>Class-size rounding.</b> Applying Eq. 1, S<sub>c</sub> = int(P<sub>c</sub> × <span data-f="target_size" data-fmt="int"></span>), to the exact class proportions gives <span data-f="exact_alloc_total" data-fmt="int"></span> rows, not the published <span data-f="n_sub" data-fmt="int"></span>. The published counts come out only when each class percentage is first rounded to <span data-f="percent_decimals"></span> decimals (<code>PERCENT_DECIMALS</code> in <code>repro/config.py</code>).</div>
+        <div class="card"><b>Sampling order.</b> Each class is sampled separately with <code>DataFrame.sample(…, random_state=<span data-f="random_state"></span>)</code>, and the class blocks are joined in the order <span class="mono small" data-f="concat_order" data-fmt="list"></span>. With this order our file matches the published one row for row.</div>
+        <div class="card"><b>What counts as zero.</b> Only the value 0 is counted as a zero. The IP address string <code>0.0.0.0</code> is not, which is what gives the paper’s zero counts.</div>
+        <div class="card"><b>Estimators.</b> Sample standard deviation (ddof = 1), linear-interpolation quartiles, SciPy’s default skewness and (Fisher) kurtosis, Pearson correlation, base-2 Shannon entropy. These reproduce the printed values.</div>
+      </div>
+
+      <h3>Environment</h3>
+      <p class="small">Last full run: <span data-f="run_generated"></span>, <span data-f="run_seconds"></span> seconds, on <span id="envLine"></span>. Input file SHA-1 <code data-f="sha1"></code>.</p>
+    </section>
+
+    <!-- ===================================================== 5. CODE -->
+    <section class="block" id="code">
+      <div class="kicker">Section 5</div>
+      <h2>Code files</h2>
+      <p class="lead">Every file used for the reproduction: what it is for, what it reads, what it writes, and its full source. Output files link to the results they produced.</p>
+      <div class="explorer">
+        <div class="file-list" id="fileList" role="tablist" aria-label="Code files"></div>
+        <div class="file-detail card" id="fileDetail"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================== 6. RESULTS -->
+    <section class="block" id="results">
+      <div class="kicker">Section 6</div>
+      <h2>Results, step by step</h2>
+      <p class="lead">Our reproduced tables and figures for each step, with the paper’s value shown wherever it differs. Every figure here was drawn by our code from our own numbers.</p>
+      <div class="tabs" role="tablist" id="resultTabs"></div>
+      <div id="resultPanel"></div>
+    </section>
+
+    <!-- ===================================================== 7. CHECKS -->
+    <section class="block" id="checks">
+      <div class="kicker">Section 7</div>
+      <h2>All <span data-f="n_checks"></span> checks</h2>
+      <p class="lead">Every number the paper prints, next to our value. Filter by part of the paper, show only the differences, or search for a feature.</p>
+      <div class="card" style="margin-bottom:16px">
+        <h4 style="margin-top:0">Reproduced, by part of the paper</h4>
+        <div class="sec-bars" id="secBars"></div>
+      </div>
+      <div class="toolbar">
+        <div class="seg" role="group" aria-label="Filter by result">
+          <button data-filter="all" aria-pressed="true">All</button>
+          <button data-filter="ok" aria-pressed="false">Reproduced</button>
+          <button data-filter="diff" aria-pressed="false">Different</button>
+        </div>
+        <select id="secFilter" aria-label="Part of the paper"></select>
+        <input type="search" id="checkSearch" placeholder="Search, e.g. IN_BYTES or entropy" aria-label="Search checks">
+        <span class="result-count" id="checkCount"></span>
+      </div>
+      <div class="table-wrap checks-wrap"><table id="checksTable"></table></div>
+    </section>
+
+    <!-- ===================================================== 8. DISCREPANCIES -->
+    <section class="block" id="discrepancies">
+      <div class="kicker">Section 8</div>
+      <h2>Discrepancies</h2>
+      <p class="lead">The <span data-f="n_mismatch"></span> values that differ from the paper, and why. None of them is a failure of the reproduction: each one is an inconsistency inside the paper itself.</p>
+      <div class="disc" id="discList"></div>
+    </section>
+
+    <!-- ===================================================== 9. OBSERVATIONS -->
+    <section class="block" id="observations">
+      <div class="kicker">Section 9</div>
+      <h2>Beyond the numbers</h2>
+      <p class="lead">Reproducing the tables exactly does not mean every conclusion follows from them. These are facts we found during the reproduction that the paper does not report, or states differently. Each is recomputed by <code>observations.py</code>.</p>
+      <div class="obs">
+        <div class="card">
+          <h4>Maximum values were not preserved</h4>
+          <blockquote>“The minimum and maximum values were preserved for all features.” (paper, Sec. 4)</blockquote>
+          <p>The paper’s own Table 5, which we reproduce exactly, shows a different maximum in the subset for <span data-f="max_not_preserved"></span> of the <span data-f="n_numeric"></span> numerical features.</p>
+          <div id="maxTable"></div>
+        </div>
+        <div class="card">
+          <h4>Some correlations are lost, not just “attenuated”</h4>
+          <p>The paper says the correlation structures “remained consistent”. In the subset, IN_BYTES–OUT_BYTES falls from <span data-f="corr_ib_ob.ours" data-fmt="dec2"></span> to <span data-f="corr_ib_ob.sub.ours" data-fmt="dec2"></span>, OUT_BYTES–IN_PKTS from <span data-f="corr_ob_ip.ours" data-fmt="dec2"></span> to <span data-f="corr_ob_ip.sub.ours" data-fmt="dec2"></span>, and IN_BYTES–OUT_PKTS from <span data-f="corr_ib_op.ours" data-fmt="dec2"></span> to <span data-f="corr_ib_op.sub.ours" data-fmt="dec2"></span>. The full-data values rest on a handful of extreme flows, which a <span data-f="pct_sub"></span>% sample is unlikely to contain. Removing just <span data-f="sens_k5.flows_removed" data-fmt="int"></span> of the <span data-f="n_full" data-fmt="int"></span> flows lowers IN_BYTES–OUT_BYTES on the <em>full</em> data from <span data-f="sens_k0.r(IN_BYTES,OUT_BYTES)" data-fmt="dec3"></span> to <span data-f="sens_k5.r(IN_BYTES,OUT_BYTES)" data-fmt="dec3"></span>.</p>
+          <div id="sensTable"></div>
+        </div>
+        <div class="card">
+          <h4>Rare classes become very small</h4>
+          <p>Proportional sampling leaves <span data-f="ransomware_sub"></span> ransomware flows (of <span data-f="ransomware_full"></span>) and <span data-f="mitm_sub"></span> mitm flows (of <span data-f="mitm_full" data-fmt="int"></span>) in the subset. A 20% test split would hold about one ransomware flow, too few to train or evaluate a classifier on that class.</p>
+        </div>
+        <div class="card">
+          <h4>Identifier features are kept</h4>
+          <p>The paper classifies IP addresses and ports as <em>identifiers</em> (Table 2) but keeps them in the dataset. A model can memorise which hosts attacked instead of learning what an attack looks like.</p>
+        </div>
+        <div class="card">
+          <h4>Unspecified addresses</h4>
+          <p><span data-f="zero_ip_both"></span> flows use <code>0.0.0.0</code> as both source and destination IP (<span data-f="zero_ip_both_sub"></span> of them are in the subset). The paper does not mention them.</p>
+        </div>
+        <div class="card">
+          <h4>No model was trained</h4>
+          <p>The conclusion that the subset is useful for AI modelling rests on statistical similarity only. Whether models trained on the subset behave like models trained on the full data is not tested in the paper.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================== 10. CONCLUSION -->
+    <section class="block" id="conclusion">
+      <div class="kicker">Section 10</div>
+      <h2>Conclusion</h2>
+      <p class="lead">Can the results of Martinez-Fuentes et al. (2026) be reproduced? Yes.</p>
+      <div class="verdict-list" id="verdictList"></div>
+      <div class="callout" style="margin-top:20px">
+        <h4>What this means</h4>
+        <p>The framework and the published subset are exactly what the paper says they are, and anyone can regenerate them with this code. The subset is suitable for the statistical exploration the paper performs. Its suitability for training and comparing machine-learning models, which the paper claims but does not test, is the starting point of the next part of this project (Task 2, <a href="https://github.com/ali-Hamza817/IoT-Semester-Project/blob/main/LEAF_README.md" target="_blank" rel="noopener">LEAF</a>).</p>
+      </div>
+    </section>
+
+    <!-- ===================================================== 11. RUN -->
+    <section class="block" id="run">
+      <div class="kicker">Section 11</div>
+      <h2>Run it yourself</h2>
+      <p class="lead">Needs Python 3.11 or newer and about 150 MB of disk space for the downloaded data.</p>
+<pre class="cmd">git clone https://github.com/ali-Hamza817/IoT-Semester-Project.git
+cd IoT-Semester-Project
+pip install -r requirements.txt
+
+python run_pipeline.py                # downloads the data, runs Steps 1-5, checks every value
+python run_pipeline.py --no-download  # re-run with the data already on disk
+python observations.py                # recomputes Section 9 of this report
+python tools/build_web_data.py        # rebuilds this website's data from results/</pre>
+      <h3>Where things are</h3>
+<pre class="cmd">run_pipeline.py                  entry point: Steps 1-5, figures, comparison with the paper
+observations.py                  extra facts (Section 9)
+repro/                           the reproduction package (config, download, eda, downsampling,
+                                 plots, paper_values, compare)
+results/tables/                  every reproduced table as CSV, plus all paper-vs-reproduced checks
+results/figures/                 reproduced Figures 2-4
+results/reproduction_report.md   generated report
+web/                             this website (static; its data is web/data/report.json)
+tools/build_web_data.py          builds web/data/report.json from results/</pre>
+    </section>
+
+    </div>
+  </main>
+</div>
+
+<footer class="site">
+  Every result, table, check and figure on this page is loaded from the pipeline outputs in <code>results/</code> (via <code>tools/build_web_data.py</code>); none is typed in by hand.
+  Paper: Martinez-Fuentes et al., Int. J. Inf. Secur. 25:62 (2026), CC BY-NC-ND 4.0. Dataset: Sarhan et al. (2021), University of Queensland.
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Enlarged figure"><img alt=""></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js" defer></script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

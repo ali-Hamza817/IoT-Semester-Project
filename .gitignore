@@ -1,5 +1,5 @@
 # Datasets: downloaded by run_pipeline.py; non-commercial licences, not redistributed
-data/
+/data/
 
 # Paper PDF: available open access at https://doi.org/10.1007/s10207-026-01235-z
 *.pdf
